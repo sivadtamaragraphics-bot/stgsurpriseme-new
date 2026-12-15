@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>SURPRISE ME by STG</title>
+<title>SURPRISE ME by STG (Updated)</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Pick a theme, press the button, and get a ready-to-use image prompt from STG.">
 <meta name="theme-color" content="#0A0A0B">
@@ -200,7 +200,7 @@ footer .f3{color:var(--green);letter-spacing:.4em;margin:0}
   <header class="bar">
     <a class="mark" href="#" aria-label="SURPRISE ME by STG home">
       <span class="logo"><b>ST</b><i>G</i></span>
-      <small>STG · Sivad Tamara Graphics</small>
+      <small>STG™ · Sivad Tamara Graphics™</small>
     </a>
     <span class="tag">Random prompts. Real creators.</span>
   </header>
@@ -213,7 +213,7 @@ footer .f3{color:var(--green);letter-spacing:.4em;margin:0}
       <span class="spark s4" aria-hidden="true">✦</span>
       <p class="eyebrow"><span>✦</span> Tonight’s assignment is waiting <span>✦</span></p>
       <h1 id="title">Surprise<br><span class="me">Me</span></h1>
-      <div class="by">by STG · Creator Challenge</div>
+      <div class="by">by STG™ · Creator Challenge</div>
       <p class="lede">Press the button. Take the challenge.<br><em>Show us what you made.</em></p>
       <p class="sub">You don’t pick it. You just make it. 👀</p>
       <button class="shuffle" id="shuffle" type="button">
@@ -285,7 +285,7 @@ footer .f3{color:var(--green);letter-spacing:.4em;margin:0}
 
         <details class="bonus" id="mine-box" open>
           <summary class="bonus-label"><span class="bonus-num">Bonus 2</span> Make it mine <span class="opt">optional</span></summary>
-          <p class="p-help">Add your real details. They go straight into the prompt and the caption, and they stay saved for every surprise until you clear them.</p>
+          <p class="p-help">Add your real details. They go straight into the prompt and the caption, and they stay saved for every surprise until you clear them. Date, time and location are only used on invitations and event flyers.</p>
           <div class="row"><button class="btn btn-again btn-sm" id="d-clear" type="button">✕ Clear My Details</button><p class="feedback" id="d-note" hidden></p></div>
           <div class="mine-grid">
             <label for="d-name">Name, business or event<input id="d-name" type="text" autocomplete="off" placeholder="Davis Family Reunion"></label>
@@ -311,8 +311,8 @@ footer .f3{color:var(--green);letter-spacing:.4em;margin:0}
   </main>
 
   <footer>
-    <p class="f1">Surprise Me <b>by STG</b></p>
-    <p class="f2">A Sivad Tamara Graphics (STG) tool for creators who say yes to the surprise.</p>
+    <p class="f1">Surprise Me <b>by STG™</b></p>
+    <p class="f2">A Sivad Tamara Graphics™ (STG™) tool for creators who say yes to the surprise.</p>
     <p class="f3" aria-hidden="true">✦ ✦ ✦</p>
   </footer>
 </div>
@@ -324,9 +324,9 @@ const subj=(names,scenes,person=false)=>split(names).map(name=>({name,scenes:spl
 const profile=(type,items,real,cartoon,exp,moods,typo,elements,comps,outputs,phrases,palettes)=>({type,items,pools:{realistic:split(real),cartoon:split(cartoon),experimental:split(exp)},moods:split(moods),typography:split(typo),elements:split(elements),compositions:split(comps),outputs:split(outputs),phrases:split(phrases),palettes});
 
 const profiles=[
-profile('FASHION / STREETWEAR',subj('curvy fashion model|streetwear designer|sneaker collector','rooftop at golden hour|downtown crosswalk|minimalist fashion studio',true),
+profile('FASHION / STREETWEAR',[...subj('curvy fashion model|streetwear designer|sneaker collector','rooftop at golden hour|downtown crosswalk|minimalist fashion studio',true),...subj('menswear model in a tailored suit|man in luxury streetwear|woman in a bold power suit|plus-size fashion model|stylist pulling looks from a clothing rack|couple in coordinated streetwear','luxury boutique|city rooftop at golden hour|downtown crosswalk|minimalist fashion studio|fashion week street scene',true)],
  'Magazine editorial|Cinematic realism|Afro-luxe editorial','Fashion Doll 3D|Curvy Streetwear Doll|Urban Chibi|Hyper Cartoon Realism 3D','90s urban|Y2K',
- 'Confident|Edgy|Unbothered','Chrome 3D|Graffiti|Condensed Sans','Chrome Accents|Spray Paint Mist|Stars|Tag Marks|Light Flares','Full-Body Hero|Streetwear Poster|Off-Center Editorial','Poster|Magazine Cover|Brand Campaign','DRESSED IN CONFIDENCE|STYLE IS THE STATEMENT|WALK LIKE YOU MEAN IT',[0,3,6,11]),
+ 'Confident|Edgy|Unbothered','Chrome 3D|Graffiti|Condensed Sans','Chrome Accents|Spray Paint Mist|Stars|Tag Marks|Light Flares','Full-Body Hero|Streetwear Poster|Off-Center Editorial','Poster|Magazine Cover|Brand Campaign|Social Media Graphic|T-Shirt Design|Lookbook Page','DRESSED IN CONFIDENCE|STYLE IS THE STATEMENT|WALK LIKE YOU MEAN IT|DRIP DEPARTMENT|DRESSED TO IMPRESS MYSELF|SLAY IS THE STANDARD|STYLE HAS NO SIZE|OUTFIT OF THE DAY, EVERY DAY',[0,3,6,11]),
 profile('BEAUTY BRAND',[...subj('serum bottle|lip gloss trio|perfume bottle|hair oil|press-on nail set','white marble vanity|soft-lit product studio'),...subj('makeup artist|esthetician','beauty studio|editorial studio',true)],
  'Luxury product photography|Premium commercial photography|Luxury editorial','Glossy 3D Cartoon|Luxury Chibi|High-Gloss Illustration','Glossy modern airbrush art',
  'Glamorous|Glowing|Radiant','Luxury Serif|Thin Sans|Handwritten Script','Pearls|Sparkles|Gold Accents|Fresh Florals|Water Droplets','Centered Hero|Advertisement Layout|Symmetrical Luxury','Product Advertisement|Brand Campaign|Social Media Graphic','GLOW ON PURPOSE|SKIN FIRST, ALWAYS|MADE TO SHINE',[4,7,9,12]),
@@ -336,9 +336,9 @@ profile('CREATOR / ENTREPRENEUR',subj('woman entrepreneur|man entrepreneur|conte
 profile('PRODUCT ADVERTISEMENT',subj('tumbler|tote bag|sneakers|hoodie|T-shirt|bucket hat|candle','white commercial studio|colored seamless backdrop'),
  'Hyper-realistic 3D|Bold graphic advertising|Premium commercial photography','High-Gloss Illustration','Modern pop-art|Modern bold graphic poster',
  'Bold|Playful|Fresh','Bold 3D|Condensed Sans|Retro Bubble','Floating Shapes|Color Splashes|Sparkles|Starburst Badge|Soft Shadows','Product Hero|Floating Elements|Advertisement Layout','Product Advertisement|Social Media Graphic|Website Hero','NEW DROP|ADD TO CART ENERGY|LIMITED RUN',[1,3,5,13]),
-profile('DIGITAL PRODUCT PROMO',subj('digital planner on a tablet|phone app screen|online course dashboard|ebook cover|printable bundle','clean desk setup|floating gradient space'),
+profile('DIGITAL PRODUCT PROMO',[...subj('digital planner on a tablet|phone app screen|online course dashboard|ebook cover|printable bundle','clean desk setup|floating gradient space'),...subj('woman showing her digital planner on a tablet|creator holding up a phone to show a new online course|teacher holding a freshly printed classroom bundle|small business owner celebrating a sale notification on her laptop|man launching his ebook on a laptop','bright home office|modern creative studio|stylish coffee shop',true)],
  'Hyper-realistic 3D|Clean tech mockup|Premium commercial photography','High-Gloss Illustration','Modern pop-art',
- 'Organized|Inspired|Fresh','Condensed Sans|Bold 3D|Thin Sans','Floating UI Cards|Sparkles|Geometric Shapes|Light Streaks','Device Mockup|Floating Elements|Product Hero','Social Media Graphic|Website Hero|App Promotion','DOWNLOAD THE GLOW-UP|INSTANT ACCESS|YOUR NEXT LEVEL, DIGITIZED',[2,8,10,14]),
+ 'Organized|Inspired|Fresh','Condensed Sans|Bold 3D|Thin Sans','Floating UI Cards|Sparkles|Geometric Shapes|Light Streaks','Device Mockup|Floating Elements|Product Hero','Social Media Graphic|Website Hero|App Promotion|Product Advertisement|Poster','DOWNLOAD THE GLOW-UP|INSTANT ACCESS|YOUR NEXT LEVEL, DIGITIZED|NOW AVAILABLE FOR INSTANT DOWNLOAD|PRINT IT. USE IT. LOVE IT.|SHOP MY DIGITAL STORE|MADE FOR BUSY CREATORS',[2,8,10,14]),
 profile('RETRO CULTURE',[...subj('roller skater','roller rink',true),...subj('vinyl DJ','record store',true)],
  'Cinematic realism|High-fashion editorial photography','Retro-Modern 3D Cartoon|Airbrush Cartoon|Y2K Cartoon','70s-inspired modern design|80s-inspired modern design|Glossy modern airbrush art|Modern bold graphic poster',
  'Nostalgic|Groovy|Fun','Retro Bubble|Airbrush Lettering|Collegiate','Starbursts|Sunset Stripes|Cassette Tapes|Disco Light','Bold Modern Poster|Centered Hero|Badge Layout','Poster|T-Shirt Design|Album Cover','BACK IN MY DAY|STILL GOT THE GROOVE|REWIND THE VIBE',[3,5,13,14]),
@@ -400,7 +400,7 @@ profile('FAITH & CHURCH',[...subj('church choir|pastor at the pulpit|first lady 
  'Glossy 3D realism|Cinematic realism|Magazine editorial','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art|Modern bold graphic poster','Uplifting|Radiant|Joyful','Luxury Serif','Stained Glass Light|Doves|Soft Rays|Gold Accents|Lilies','Centered Hero|Editorial Split|Layered Poster','Social Media Graphic|T-Shirt Design|Program Cover|Poster','BLESSED AND HIGHLY FAVORED|WALK BY FAITH|PRAYED UP|SUNDAY BEST',[]),
 profile('COMMUNITY EVENTS',[...subj('community organizer|block party DJ|team of volunteers','neighborhood block party|community center|park festival',true),...subj('school supply giveaway table|food drive boxes|bounce house','neighborhood block party|community center|park festival')],
  'Glossy 3D realism|Cinematic realism|Magazine editorial','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art|Modern bold graphic poster','Upbeat|Welcoming|Energetic','Bold 3D','Balloons|Bunting Flags|Confetti|Music Notes|Sun Rays','Layered Poster|Centered Hero|Group Portrait','Poster|Social Media Graphic|Yard Sign','BACK-TO-SCHOOL BASH|COMMUNITY OVER EVERYTHING|BLOCK PARTY SATURDAY|IT TAKES A VILLAGE',[]),
-profile('SISTERHOOD & GREEK LIFE',[...subj('sorority sisters|line sisters|chapter president','campus yard|step show stage|brunch table with flowers',true),...subj('sorority sisters at a gala','gala ballroom',true),...subj('pearl necklace and roses|stack of service-project care packages','brunch table with flowers|campus yard')],
+profile('SISTERHOOD & GREEK LIFE',[...subj('sorority sisters|line sisters|sorority chapter president','campus yard|step show stage|brunch table with flowers',true),...subj('sorority sisters at a gala','gala ballroom',true),...subj('pearl necklace and roses|stack of service-project care packages','brunch table with flowers|campus yard')],
  'Glossy 3D realism|Cinematic realism|Magazine editorial','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art|Modern bold graphic poster','Proud|Elegant|Celebratory','Luxury Serif','Pearls|Roses|Ivy Leaves|Stars|Confetti','Group Portrait|Centered Hero|Editorial Split','Social Media Graphic|T-Shirt Design|Invitation|Poster','SISTERHOOD FOR LIFE|SERVICE, SCHOLARSHIP, SISTERHOOD|CHAPTER PROUD|FOREVER BONDED',[]),
 profile('CAREER & PROFESSIONAL',[...subj('nurse in navy scrubs','bright hospital hallway',true),...subj('attorney','courthouse steps',true),...subj('realtor','front of a modern home',true),...subj('hairstylist','luxury hair salon',true),...subj('engineer','modern office',true),...subj('dentist','modern dental office',true)],
  'Glossy 3D realism|Cinematic realism|Magazine editorial','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art|Modern bold graphic poster','Confident|Trustworthy|Accomplished','Condensed Sans','Clean Geometric Lines|Light Streaks|Stars|Gold Accents','Editorial Split|Centered Hero|Layered Poster','Business Card Design|Social Media Graphic|Poster','BOOK YOUR APPOINTMENT|NOW HIRING GREATNESS|EXPERTISE YOU CAN TRUST|CLIENTS FIRST',[]),
@@ -409,6 +409,27 @@ profile('PATCHES & STICKERS',[...subj('woman with a confident pose|classroom tea
 profile('ANTHROPOMORPHIC OBJECTS',subj('coffee cup|sneaker|cupcake|stack of books|school bus|red apple|pair of sunglasses|lipstick|boombox|donut|smartphone|tube of lip gloss|takeout box|alarm clock|pumpkin|ice cream cone|backpack|taco|teapot|houseplant','bright color-blocked studio|busy city sidewalk|kitchen counter|classroom desk|candy-colored dreamscape|rooftop party|beach boardwalk|cozy living room'),
  'Hyper-realistic 3D|Glossy 3D realism','Glossy 3D Cartoon|Glossy Vinyl-Toy 3D Character|High-Gloss Illustration|Hyper Cartoon Realism 3D|Stylized 3D Character','Modern pop-art',
  'Sassy|Hilarious|Confident','Puffy 3D','Sparkles|Confetti|Stars|Comic Pop Bursts|Floating Shapes|Splashes','Centered Hero|Floating Elements|Diagonal Dynamic|Bold Modern Poster','Social Media Graphic|Poster|T-Shirt Design|Sticker Design|Greeting Card','I WOKE UP LIKE THIS|MAIN CHARACTER ENERGY|DON’T TALK TO ME BEFORE COFFEE|TOO COOL FOR SCHOOL|SWEET BUT SASSY|STAY GOLDEN|EXTRA, AND PROUD',[]),
+profile('GREEK LIFE',[...subj('fraternity brothers stepping in sync|line brothers at their probate show','step show stage|campus yard at sunset',true),...subj('sorority sisters strolling in a line|new sorority members revealed at their probate show','campus yard at sunset|step show stage',true),...subj('frat brother in a tailored suit at a Founders’ Day banquet|sorority sister in pearls at a Founders’ Day banquet','elegant Founders’ Day banquet hall',true),...subj('fraternity brothers at a community service project|sorority sisters at a community service project','community service site|neighborhood park',true),...subj('fraternity brothers at a homecoming tailgate|sorority sisters at a homecoming tailgate','homecoming tailgate',true)],
+ 'Cinematic realism|Magazine editorial|Glossy 3D realism','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art',
+ 'Proud|Electric|Legacy','Bold 3D','Confetti|Stage Lights|Stars|Ribbons|Light Flares','Group Portrait|Centered Hero|Diagonal Dynamic','Social Media Graphic|T-Shirt Design|Poster|Invitation','BROTHERHOOD FOR LIFE|PROBATE SEASON|STROLLING THROUGH|SERVICE IS OUR LEGACY|FOUNDERS’ DAY PROUD|BONDED FOR LIFE',[]),
+profile('HBCU CULTURE',[...subj('HBCU drum major mid-strut|marching band in full uniform|dance line of majorettes in classy, full-coverage sequined uniforms','homecoming football stadium|parade route on homecoming morning',true),...subj('college students hanging out on the yard|HBCU homecoming queen waving from a parade float|HBCU graduate in cap and gown celebrating','the campus yard|graduation stage|parade route on homecoming morning',true),...subj('alumni at a homecoming tailgate|step team mid-routine','homecoming tailgate|campus yard at sunset',true)],
+ 'Cinematic realism|Magazine editorial|Glossy 3D realism','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art',
+ 'Proud|Electric|Joyful','Bold 3D','Confetti|Pennant Flags|Stars|Marching Band Plumes|Light Flares','Centered Hero|Full-Body Hero|Diagonal Dynamic|Group Portrait','Poster|T-Shirt Design|Social Media Graphic|Yard Sign','HBCU MADE|HOMECOMING IS A HOLIDAY|I LOVE MY HBCU|THE YARD IS CALLING|ROOTED IN EXCELLENCE|FIFTH QUARTER READY',[]),
+profile('FRIENDS & BFFS',[...subj('ladies on a girls’ trip|two girlfriends twinning in matching outfits|ladies’ brunch with mimosa-free mocktails','tropical beach resort|stylish brunch spot|city rooftop at golden hour',true),...subj('birthday squad on a rooftop|best friends taking a mirror selfie|friends at a game night|best friends laughing on a road trip','city rooftop at golden hour|cozy living room|convertible on a coastal highway|bright apartment hallway mirror',true),...subj('guys’ night out at a lounge|fellas at a cookout around the grill','upscale lounge|backyard cookout',true)],
+ 'Cinematic realism|Magazine editorial|Glossy 3D realism','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art',
+ 'Joyful|Hilarious|Carefree','Puffy 3D','Confetti|Sparkles|Hearts|Stars|Balloons','Group Portrait|Centered Hero|Editorial Split','Social Media Graphic|Poster|T-Shirt Design|Invitation','BESTIES FOR LIFE|FRIENDS ARE THE FAMILY WE CHOOSE|GIRLS’ TRIP ACTIVATED|MY PERSON|SQUAD GOALS|SOUL SISTERS|BROTHERS BY CHOICE',[]),
+profile('COUPLES & LOVE',[...subj('couple on a rooftop date night|newly engaged couple showing off the ring|married couple celebrating their anniversary|couple cooking dinner together|couple slow dancing|couple in coordinated outfits','candlelit rooftop|elegant restaurant|stylish modern kitchen|ballroom dance floor|city street at golden hour',true)],
+ 'Cinematic realism|Magazine editorial|Glossy 3D realism','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art',
+ 'Romantic|Joyful|Magnetic','Luxury Serif','Rose Petals|Soft Bokeh|Sparkles|Hearts|Candlelight','Centered Hero|Editorial Split|Full-Body Hero','Social Media Graphic|Greeting Card|Invitation|Poster|T-Shirt Design','US AGAINST THE WORLD|BLACK LOVE IS BEAUTIFUL|MY FOREVER|SHE SAID YES!|STILL CHOOSING YOU|LOVE LOOKS GOOD ON US',[]),
+profile('AI & CREATORS',[...subj('woman building her business with AI at a sleek desk|content creator filming with a ring light|man designing products on a tablet with a glowing AI interface|team of creators brainstorming around holographic screens|teacher using AI to plan lessons|woman launching her online shop on a laptop','modern home studio|sleek creative office|glowing futuristic studio|bright classroom after hours',true)],
+ 'Cinematic realism|Magazine editorial|Glossy 3D realism','Stylized 3D Character|Premium Animated Character|Signature Chibi|Glossy 3D Cartoon|High-Gloss Illustration','Modern pop-art',
+ 'Innovative|Confident|Inspired','Bold 3D','Glowing UI Panels|Light Streaks|Sparkles|Floating Icons|Geometric Shapes','Centered Hero|Editorial Split|Floating Elements','Social Media Graphic|Poster|Website Hero','WORK SMARTER WITH AI|PROMPT. CREATE. PROFIT.|THE FUTURE IS CREATIVE|BUILT WITH AI, POWERED BY ME|MY ASSISTANT IS AI|CREATE MORE, STRESS LESS',[]),
+profile('KIDS & PLAY',[...subj('little girl building a giant block tower','bright, colorful playroom',true),...subj('little girl hosting a tea party for her stuffed animals','sunny bedroom full of toys',true),...subj('little girl unboxing a new toy','bright, colorful playroom',true),...subj('little boy racing a remote-control car','backyard race track drawn in chalk',true),...subj('little boy playing with dinosaur toys in a sandbox','sunny park sandbox',true),...subj('little boy flying a superhero kite','grassy park on a windy day',true),...subj('kids building a pillow fort','cozy living room',true),...subj('kids jumping in a ball pit','indoor play place',true),...subj('kids riding scooters at the park','sunny park path',true),...subj('kids building a cardboard rocket ship','backyard',true),...subj('kids finger painting a giant mural','bright art room',true),...subj('kids wide-eyed in a toy store','colorful toy store aisle',true),...subj('teddy bear|toy robot|rubber duck|stack of building blocks|toy race car|rocking horse|plush unicorn|jack-in-the-box','colorful playroom|toy store shelf|candy-colored dreamscape')],
+ 'Glossy 3D realism|Cinematic realism','Signature Chibi|Glossy 3D Cartoon|Glossy Vinyl-Toy 3D Character|Toy-Like 3D|Premium Animated Character|Stylized 3D Character|High-Gloss Illustration','Modern pop-art',
+ 'Joyful|Playful|Wonder-Filled','Puffy 3D','Confetti|Floating Toys|Bubbles|Stars|Balloons|Building Blocks','Centered Hero|Floating Elements|Diagonal Dynamic','Social Media Graphic|Poster|T-Shirt Design|Sticker Design|Invitation|Greeting Card','PLAYTIME IS THE BEST TIME|LITTLE BUT MIGHTY|BUILT FOR FUN|IMAGINATION STATION|KID BOSS|TOYS ON, WORRIES OFF|WILD AND WONDERFUL',[]),
+profile('CRAZY & UNEXPECTED',[...subj('grandma DJing a packed rooftop party in giant sunglasses','rooftop party at night',true),...subj('man arriving at the cookout on a horse, holding a pan of mac and cheese','backyard cookout',true),...subj('auntie in a superhero cape guarding the last slice of sweet potato pie','holiday dining room',true),...subj('teacher surfing a giant inflatable flamingo down the school hallway on the last day','school hallway on the last day of school',true),...subj('church usher directing late arrivals like an air-traffic controller with light-up wands','church sanctuary entrance',true),...subj('woman getting her nails done while riding a roller coaster','amusement park roller coaster',true),...subj('dad at the grill wearing a chef hat and swim goggles because of the smoke','smoky backyard cookout',true),...subj('barber giving a perfect line-up in the middle of a wild windstorm','barbershop doorway in a windstorm',true),...subj('woman pushing a giant inflatable dinosaur in a shopping cart through the grocery store','bright grocery store aisle',true),...subj('grandpa on roller skates leading a soul train line','family reunion dance floor',true),...subj('man hiding from a meeting inside a giant potted plant','modern office',true),...subj('teacher holding back an avalanche of permission slips','overflowing classroom',true),...subj('couple arriving at their wedding reception on a giant swan float','glamorous wedding reception',true),...subj('mom sprinting in heels to catch the ice cream truck','neighborhood street on a sunny day',true),...subj('woman with a perfect silk press standing calmly in the rain under a giant umbrella hat','city street in a rainstorm',true),...subj('man carrying all the grocery bags in one trip, wildly overloaded','front porch steps',true),...subj('kids having a water balloon fight at a very fancy garden party','elegant garden party',true),...subj('big sister using a megaphone to wake everyone up on Christmas morning','decorated living room by the tree',true)],
+ 'Cinematic realism|Glossy 3D realism','Hyper Cartoon Realism 3D|Stylized 3D Character|Glossy 3D Cartoon|Premium Animated Character|Signature Chibi','Modern pop-art',
+ 'Unhinged|Hilarious|Over-the-Top','Puffy 3D','Comic Pop Bursts|Motion Lines|Confetti|Sparkles|Flying Props|Sweat Drops','Centered Hero|Diagonal Dynamic|Reaction Close-Up','Social Media Graphic|Poster|T-Shirt Design|Sticker Design|Greeting Card','WILD',[]),
 profile('JOKES & HUMOR',[...subj('woman texting “I’m 5 minutes away” while still in her bonnet and robe','bathroom with a lit vanity mirror',true),...subj('auntie guarding the cookout plates','backyard cookout',true),...subj('man stuck in a meeting that should have been an email','modern conference room',true),...subj('friends blowing up the group chat at 2 a.m.','bright split-screen of bedrooms lit by phone screens',true),...subj('big mama giving the “don’t make me come in there” look','grandma’s kitchen doorway',true),...subj('teacher in a standoff with a jammed copier','school copy room',true),...subj('man taking gym selfies instead of working out','modern gym',true),...subj('woman juggling three cups of coffee on a Monday morning','busy office desk',true),...subj('uncle owning the dance floor at the cookout','backyard cookout',true),...subj('woman leaving the beauty supply store with a full basket','beauty supply store aisle',true),...subj('man building furniture with way too many leftover screws','living room covered in boxes',true),...subj('friends at brunch pretending not to see the check','bright brunch spot',true),...subj('baker proudly holding a tray of donuts','colorful bakery counter',true),...subj('man tearing the couch apart looking for the TV remote','living room couch',true),...subj('woman protecting her snacks from everyone in the house','kitchen pantry',true),...subj('friends arguing about who’s the better cook','family kitchen',true)],
  'Glossy 3D realism|Cinematic realism|Magazine editorial','Hyper Cartoon Realism 3D|Stylized 3D Character|Premium Animated Character|Glossy 3D Cartoon|Signature Chibi','Modern pop-art',
  'Hilarious|Sassy|Over-the-Top','Puffy 3D','Comic Pop Bursts|Motion Lines|Sweat Drops|Sparkles|Question Marks|Little Hearts','Centered Hero|Editorial Split|Reaction Close-Up','Social Media Graphic|Poster|T-Shirt Design|Sticker Design|Greeting Card','LOL',[]),
@@ -468,7 +489,7 @@ const palettes=[
  /* neon */     ['Hot Pink','Electric Lime','Black','White'],
  /* neon */     ['Electric Blue','Neon Orange','Black','White']
 ];
-const colors={'Hot Pink':'#FF3E88','Kelly Green':'#22C579',Gold:'#E2B33C',Black:'#0A0A0B',White:'#FAFAF9',Emerald:'#00A86B','Ruby Red':'#C8103F',Sapphire:'#1450C8',Amethyst:'#9B4DCA',Ivory:'#FFFBEF','Deep Teal':'#007C80',Magenta:'#E3138E',Cream:'#FFF1D6','Royal Purple':'#6A2BD9','Burnt Orange':'#D9601A',Mustard:'#E8B021',Tangerine:'#FF8A1F',Fuchsia:'#E52DBE',Turquoise:'#1FD1C4',Coral:'#FF6F61','Sunset Orange':'#FF7A2F','Sunshine Yellow':'#FFD21F','Fire Red':'#E8261B','Cobalt Blue':'#1F4FD1','Lemon Yellow':'#FFEB3B',Terracotta:'#C8553D','Olive Green':'#6B8E23',Chocolate:'#5A3221',Caramel:'#C27C3A','Bubblegum Pink':'#FF7DC0',Mint:'#5EF2B5',Lavender:'#B98CFF',Peach:'#FFB38A',Aqua:'#21E1D2','Champagne Gold':'#E6C77A','Blush Pink':'#F7A8C0','Chrome Silver':'#D9DEE4',Teal:'#00A6A6',Navy:'#16234F',Cyan:'#00E1F0','Pumpkin Orange':'#FF7518','Eucalyptus Green':'#4FB286','Pearl White':'#F8F4EE',Sand:'#F2D3A0',Amber:'#FFB000',Plum:'#8E2C75','Pine Green':'#0B6E3F','Rose Gold':'#E0A98F','Icy Blue':'#9FDCFF','Deep Red':'#B01E23','Neon Green':'#39FF6B',Crimson:'#C8102E','Royal Blue':'#2251D8',Orange:'#FF7F11',Lime:'#A6E22E','Electric Lime':'#C8FF2E','Electric Blue':'#1A6BFF','Neon Orange':'#FF6A13'};
+const colors={'Hot Pink':'#FF3E88','Kelly Green':'#22C579',Gold:'#E2B33C',Black:'#0A0A0B',White:'#FAFAF9',Emerald:'#00A86B','Ruby Red':'#C8103F',Sapphire:'#1450C8',Amethyst:'#9B4DCA',Ivory:'#FFFBEF','Deep Teal':'#007C80',Magenta:'#E3138E',Cream:'#FFF1D6','Royal Purple':'#6A2BD9','Burnt Orange':'#D9601A',Mustard:'#E8B021',Tangerine:'#FF8A1F',Fuchsia:'#E52DBE',Turquoise:'#1FD1C4',Coral:'#FF6F61','Sunset Orange':'#FF7A2F','Sunshine Yellow':'#FFD21F','Fire Red':'#E8261B','Cobalt Blue':'#1F4FD1','Lemon Yellow':'#FFEB3B',Terracotta:'#C8553D','Olive Green':'#6B8E23',Chocolate:'#5A3221',Caramel:'#C27C3A','Bubblegum Pink':'#FF7DC0',Mint:'#5EF2B5',Lavender:'#B98CFF',Peach:'#FFB38A',Aqua:'#21E1D2','Champagne Gold':'#E6C77A','Blush Pink':'#F7A8C0','Chrome Silver':'#D9DEE4',Teal:'#00A6A6',Navy:'#16234F','Salmon Pink':'#F9A2B4','Apple Green':'#3DAE2B','Charcoal Brown':'#4A3B32','Gilded Gold':'#D4AF37','Old Gold':'#C9A227',Maroon:'#7A1F2B','Primary Red':'#E3131B','Primary Blue':'#1446D9','Primary Yellow':'#FFD400','Primary Green':'#12A44A','Baby Pink':'#F9C3D7','Baby Blue':'#B7DBF6','Butter Yellow':'#FFEFA1','Pastel Mint':'#BDF0D6','Lilac':'#D6C1F2','Pastel Peach':'#FFD1B5','Seafoam':'#A6E8D6','Powder Blue':'#C9E4F5','Cotton Candy Pink':'#FFB7D8',Cyan:'#00E1F0','Pumpkin Orange':'#FF7518','Eucalyptus Green':'#4FB286','Pearl White':'#F8F4EE',Sand:'#F2D3A0',Amber:'#FFB000',Plum:'#8E2C75','Pine Green':'#0B6E3F','Rose Gold':'#E0A98F','Icy Blue':'#9FDCFF','Deep Red':'#B01E23','Neon Green':'#39FF6B',Crimson:'#C8102E','Royal Blue':'#2251D8',Orange:'#FF7F11',Lime:'#A6E22E','Electric Lime':'#C8FF2E','Electric Blue':'#1A6BFF','Neon Orange':'#FF6A13'};
 const effects={'Chrome 3D':['chrome','mirror-polished silver'],'Graffiti':['spray-paint texture','thick outline'],'Condensed Sans':['crisp drop shadow','embossed'],'Luxury Serif':['gold foil','embossed'],'Thin Sans':['gold foil','glossy enamel'],'Handwritten Script':['gold foil','embossed'],'Bold 3D':['extruded 3D','gradient'],'Mixed Typography':['drop shadow','thick outline'],'Retro Bubble':['puffy','thick outline'],'Airbrush Lettering':['airbrushed','soft glow'],'Collegiate':['chenille texture','thick outline'],'Sports Block':['thick outline','extruded 3D'],'Puffy 3D':['puffy inflated','gradient'],'Neon Tube':['neon','soft glow'],'Futuristic':['glow','chrome']};
 const personalities=['Oh, you’re gonna have fun with this one. 😏','Hmm. Interesting choice, universe. 👀','Go ahead and make it look easy.','This one has STG written all over it. 💗💚','Bet you can’t make this one boring.','Fresh assignment, hot off the press. 🔥','Somebody’s about to show out. ✨'];
 const skin=['deep brown','rich brown','warm caramel','light brown'];
@@ -477,6 +498,11 @@ const hairM=['a clean fade','short locs','360 waves','a low cut with a sharp lin
 const bodiesW=['a curvy build','a slim build','a plus-size build','an athletic build'];
 const bodiesM=['a slim build','a broad build','a plus-size build','an athletic build'];
 function genderOf(name){
+  if(/\bgrandma\b|\bmom\b|big sister/.test(name))return 'woman';
+  if(/\bgrandpa\b|\bdad\b/.test(name))return 'man';
+  if(/sorority|soror/.test(name))return 'woman';
+  if(/\bher\b/.test(name))return 'woman';
+  if(/\bhis\b|brother/.test(name))return 'man';
   if(/woman|women|mother|daughter|first lady|sisters|girl|curvy fashion model|esthetician|cheer captain|auntie|big mama/.test(name))return 'woman';
   if(/uncle/.test(name))return 'man';
   if(/\bman\b|\bmen\b|father|\bson\b/.test(name))return 'man';
@@ -512,10 +538,17 @@ const FUNNY={
  'URBAN EDITORIAL':'MY BARBER IS MY THERAPIST|LINE-UP SHARPER THAN MY OPINIONS|CORNER STORE CERTIFIED',
  'FAITH & CHURCH':'I CAME FOR THE SERMON, STAYED FOR THE REPAST|CHURCH FAN CERTIFIED|PASTOR SAID ONE MORE SONG',
  'COMMUNITY EVENTS':'COME FOR THE FOOD, STAY FOR THE FUN|THE DJ TAKES NO REQUESTS|FREE FOOD, ENOUGH SAID',
- 'SISTERHOOD & GREEK LIFE':'MY SISTERS ARE MY HYPE TEAM|BRUNCH, SERVICE, REPEAT|STROLLING INTO THE WEEKEND',
+ 'SISTERHOOD & GREEK LIFE':'Salmon Pink,Apple Green,White|Crimson,Cream,White|Royal Blue,White|Royal Blue,Gold',
  'CAREER & PROFESSIONAL':'I’M NOT BOSSY, I’M THE BOSS|WILL WORK FOR COFFEE|MY JOB IS MY CARDIO',
  'PATCHES & STICKERS':'SNACK FIRST, TALK LATER|PETTY BUT PRETTY|BUSY BEING FABULOUS',
  'ANTHROPOMORPHIC OBJECTS':'I’M NOT LAZY, I’M ON LOW BATTERY|HOT AND READY|STILL HAVEN’T HAD MY COFFEE|I’M A SNACK, LITERALLY',
+ 'GREEK LIFE':'Salmon Pink,Apple Green,White|Crimson,Cream,White|Royal Blue,White|Royal Blue,Gold|Black,Old Gold|Crimson,Cream|Royal Purple,Old Gold|Royal Blue,White|Charcoal Brown,Gilded Gold',
+ 'HBCU CULTURE':'I CAME FOR THE BAND, NOT THE GAME|HOMECOMING: NO SLEEP, ALL VIBES|MY TAILGATE HAS A DRESS CODE',
+ 'FRIENDS & BFFS':'WE’RE NOT LOUD, WE’RE JUST TOGETHER|BAD INFLUENCES SINCE DAY ONE|IF LOST, RETURN TO MY BESTIE',
+ 'COUPLES & LOVE':'SHE’S THE BOSS, I JUST WORK HERE|HE’S MINE, LADIES|MARRIED TO MY FAVORITE PERSON (MOST DAYS)',
+ 'AI & CREATORS':'I SAID PLEASE TO THE AI, JUST IN CASE|MY AI WORKS OVERTIME SO I DON’T|PROMPT ENGINEER, CERTIFIED OVERTHINKER',
+ 'KIDS & PLAY':'I RUN THIS PLAYROOM|NAP? NEVER HEARD OF IT|MY TOYS, MY RULES|SNACK BREAK, PLEASE',
+ 'CRAZY & UNEXPECTED':'WILD',
  'JOKES & HUMOR':'LOL',
  'TYPOGRAPHY ART':'BUT FIRST, NAPS|SNACKS ARE MY LOVE LANGUAGE|I’M NOT LOUD, I’M EXPRESSIVE|SARCASM LOADING…',
  'BRAND CAMPAIGN':'BUY IT BEFORE YOUR FRIEND DOES|IT’S GIVING SOLD OUT|WE MADE IT, YOU WEAR IT'
@@ -553,6 +586,13 @@ const INFO={
  'CAREER & PROFESSIONAL':['WHY CHOOSE US','Licensed experts','Fast, friendly service','Real results'],
  'PATCHES & STICKERS':['STICKER CARE','Apply to a clean surface','Press firmly','Avoid the dishwasher'],
  'ANTHROPOMORPHIC OBJECTS':['HOW TO HAVE A GOOD DAY','Drink your water','Stretch it out','Laugh at least once'],
+ 'GREEK LIFE':['PROBATE DAY CHECKLIST','Arrive early','Wear your colors','Bring your loudest cheer'],
+ 'HBCU CULTURE':['HOMECOMING CHECKLIST','Book your hotel early','Pack your school colors','Stay for the band'],
+ 'FRIENDS & BFFS':['BESTIE CHECKLIST','Check on your strong friend','Plan the trip','Show up for each other'],
+ 'COUPLES & LOVE':['3 LOVE HABITS','Say thank you','Plan date night','Laugh together'],
+ 'AI & CREATORS':['3 WAYS TO USE AI TODAY','Brainstorm ideas','Draft your captions','Design your graphics'],
+ 'KIDS & PLAY':['3 WAYS TO PLAY TODAY','Build something','Get outside','Make believe'],
+ 'CRAZY & UNEXPECTED':['HOW TO BE EXTRA','Make an entrance','Commit to the bit','Never explain yourself'],
  'JOKES & HUMOR':['HOW TO SURVIVE MONDAY','Coffee','More coffee','Pretend it’s Friday'],
  'TYPOGRAPHY ART':['FONT PAIRING 101','Pair a script with a bold sans','Use two fonts, max','Make one word the hero'],
  'BRAND CAMPAIGN':['WHY BRANDS WIN','Clear message','Consistent look','Real connection']
@@ -569,41 +609,48 @@ const VIBES={
 };
 for(const k in VIBES){const v=VIBES[k];v.moods=split(v.moods);v.typo=split(v.typo);v.el=split(v.el);}
 const PALS={
- 'FASHION / STREETWEAR':'Hot Pink,Tangerine,Royal Purple,Gold|Cobalt Blue,Fire Red,Sunshine Yellow,Black|Emerald,Hot Pink,Lime,Black|Magenta,Electric Blue,Lime,White|Ruby Red,Royal Purple,Hot Pink,Gold',
- 'URBAN EDITORIAL':'Fire Red,Sunshine Yellow,Cobalt Blue,Black|Hot Pink,Lime,Turquoise,Black|Tangerine,Royal Purple,Lime,Black|Kelly Green,Gold,Fire Red,Black',
- 'BEAUTY BRAND':'Hot Pink,Coral,Peach,Gold|Ruby Red,Hot Pink,Blush Pink,Gold|Lavender,Hot Pink,Aqua,Gold|Fuchsia,Tangerine,Peach,Gold|Emerald,Hot Pink,Blush Pink,Gold',
- 'CREATOR / ENTREPRENEUR':'Hot Pink,Kelly Green,Sunshine Yellow,Black|Cobalt Blue,Tangerine,Hot Pink,White|Magenta,Teal,Sunshine Yellow,White|Royal Purple,Lime,Tangerine,Black',
- 'FAITH & CHURCH':'Royal Purple,Gold,Ruby Red,White|Sapphire,Gold,Emerald,White|Ruby Red,Royal Purple,Gold,Ivory|Emerald,Sapphire,Gold,White|Hot Pink,Royal Purple,Gold,White',
- 'COMMUNITY EVENTS':'Fire Red,Cobalt Blue,Sunshine Yellow,White|Tangerine,Turquoise,Hot Pink,White|Hot Pink,Lime,Cobalt Blue,White|Kelly Green,Sunshine Yellow,Tangerine,White',
- 'SISTERHOOD & GREEK LIFE':'Hot Pink,Kelly Green,Gold,White|Crimson,Hot Pink,Gold,White|Royal Blue,Sapphire,Gold,White|Royal Purple,Lavender,Gold,White|Ruby Red,Hot Pink,Gold,Black|Emerald,Kelly Green,Gold,White',
- 'CAREER & PROFESSIONAL':'Navy,Cobalt Blue,Gold,White|Emerald,Teal,Gold,White|Cobalt Blue,Sunshine Yellow,Tangerine,White|Hot Pink,Kelly Green,Gold,Black|Royal Purple,Hot Pink,Gold,White',
- 'PATCHES & STICKERS':'Hot Pink,Kelly Green,Sunshine Yellow,Black|Coral,Turquoise,Sunshine Yellow,White|Royal Purple,Hot Pink,Lime,Gold|Fire Red,Cobalt Blue,Sunshine Yellow,White|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Tangerine,Fuchsia,Turquoise,White',
- 'ANTHROPOMORPHIC OBJECTS':'Hot Pink,Turquoise,Sunshine Yellow,White|Tangerine,Royal Purple,Lime,White|Coral,Mint,Lavender,Lemon Yellow|Fire Red,Cobalt Blue,Sunshine Yellow,White|Hot Pink,Kelly Green,Gold,Black|Magenta,Cyan,Lemon Yellow,Black',
- 'JOKES & HUMOR':'Hot Pink,Turquoise,Sunshine Yellow,White|Tangerine,Royal Purple,Lime,White|Fire Red,Cobalt Blue,Sunshine Yellow,White|Magenta,Cyan,Lemon Yellow,Black|Coral,Mint,Lavender,Lemon Yellow|Hot Pink,Kelly Green,Gold,Black',
- 'TYPOGRAPHY ART':'Hot Pink,Kelly Green,Gold,Black|Royal Purple,Hot Pink,Gold,Black|Coral,Turquoise,Sunshine Yellow,White|Fire Red,Cobalt Blue,Sunshine Yellow,White|Emerald,Hot Pink,Gold,Black|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Tangerine,Fuchsia,Turquoise,White|Burnt Orange,Deep Teal,Hot Pink,Gold|Electric Blue,Hot Pink,Lime,Black|Ruby Red,Hot Pink,Gold,White',
- 'BRAND CAMPAIGN':'Hot Pink,Kelly Green,Gold,Black|Fire Red,Cobalt Blue,Sunshine Yellow,White|Cobalt Blue,Tangerine,Hot Pink,White|Magenta,Teal,Gold,White',
- 'PRODUCT ADVERTISEMENT':'Tangerine,Cobalt Blue,Hot Pink,White|Hot Pink,Lime,Turquoise,White|Fire Red,Sunshine Yellow,Cobalt Blue,White|Turquoise,Coral,Sunshine Yellow,White',
- 'DIGITAL PRODUCT PROMO':'Lavender,Mint,Hot Pink,White|Electric Blue,Hot Pink,Lime,White|Teal,Coral,Lemon Yellow,White|Royal Purple,Turquoise,Hot Pink,White',
- 'RETRO CULTURE':'Burnt Orange,Mustard,Deep Teal,Hot Pink|Hot Pink,Turquoise,Sunshine Yellow,Black|Tangerine,Magenta,Royal Purple,Sunshine Yellow|Fire Red,Turquoise,Mustard,Cream',
- 'SPORTS HYPE':'Fire Red,Cobalt Blue,Gold,Black|Royal Blue,Orange,Sunshine Yellow,White|Kelly Green,Gold,Fire Red,Black|Electric Blue,Neon Orange,Lime,Black|Navy,Crimson,Gold,White',
- 'PARTY / CELEBRATION':'Hot Pink,Turquoise,Royal Purple,Gold|Royal Purple,Hot Pink,Sunshine Yellow,Gold|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Coral,Turquoise,Sunshine Yellow,Hot Pink',
- 'FOOD & BEVERAGE COMMERCIAL':'Fire Red,Sunshine Yellow,Kelly Green,White|Coral,Lemon Yellow,Mint,Hot Pink|Burnt Orange,Ruby Red,Sunshine Yellow,Cream|Peach,Hot Pink,Lime,White|Tangerine,Turquoise,Sunshine Yellow,White',
+ 'FASHION / STREETWEAR':'Hot Pink,Tangerine,Royal Purple,Gold|Cobalt Blue,Fire Red,Sunshine Yellow,Black|Emerald,Hot Pink,Lime,Black|Magenta,Electric Blue,Lime,White|Ruby Red,Royal Purple,Hot Pink,Gold|Primary Red,Primary Yellow,Primary Blue,Black|Powder Blue,Lilac,Baby Pink,Pearl White',
+ 'URBAN EDITORIAL':'Fire Red,Sunshine Yellow,Cobalt Blue,Black|Hot Pink,Lime,Turquoise,Black|Tangerine,Royal Purple,Lime,Black|Kelly Green,Gold,Fire Red,Black|Primary Red,Primary Yellow,Primary Blue,Black',
+ 'BEAUTY BRAND':'Hot Pink,Coral,Peach,Gold|Ruby Red,Hot Pink,Blush Pink,Gold|Lavender,Hot Pink,Aqua,Gold|Fuchsia,Tangerine,Peach,Gold|Emerald,Hot Pink,Blush Pink,Gold|Cotton Candy Pink,Lilac,Baby Blue,Gold|Powder Blue,Lilac,Baby Pink,Pearl White|Pastel Peach,Pastel Mint,Butter Yellow,Gold',
+ 'CREATOR / ENTREPRENEUR':'Hot Pink,Kelly Green,Sunshine Yellow,Black|Cobalt Blue,Tangerine,Hot Pink,White|Magenta,Teal,Sunshine Yellow,White|Royal Purple,Lime,Tangerine,Black|Primary Red,Primary Blue,Primary Yellow,White|Lilac,Pastel Mint,Pastel Peach,White',
+ 'FAITH & CHURCH':'Royal Purple,Gold,Ruby Red,White|Sapphire,Gold,Emerald,White|Ruby Red,Royal Purple,Gold,Ivory|Emerald,Sapphire,Gold,White|Hot Pink,Royal Purple,Gold,White|Powder Blue,Lilac,Baby Pink,Pearl White|Pastel Peach,Pastel Mint,Butter Yellow,Gold',
+ 'COMMUNITY EVENTS':'Fire Red,Cobalt Blue,Sunshine Yellow,White|Tangerine,Turquoise,Hot Pink,White|Hot Pink,Lime,Cobalt Blue,White|Kelly Green,Sunshine Yellow,Tangerine,White|Primary Red,Primary Blue,Primary Yellow,White|Primary Red,Primary Blue,Primary Green,Primary Yellow',
+ 'SISTERHOOD & GREEK LIFE':'Hot Pink,Kelly Green,Gold,White|Crimson,Hot Pink,Gold,White|Royal Blue,Sapphire,Gold,White|Royal Purple,Lavender,Gold,White|Ruby Red,Hot Pink,Gold,Black|Emerald,Kelly Green,Gold,White|Cotton Candy Pink,Lilac,Baby Blue,Gold|Powder Blue,Lilac,Baby Pink,Pearl White',
+ 'CAREER & PROFESSIONAL':'Navy,Cobalt Blue,Gold,White|Emerald,Teal,Gold,White|Cobalt Blue,Sunshine Yellow,Tangerine,White|Hot Pink,Kelly Green,Gold,Black|Royal Purple,Hot Pink,Gold,White|Primary Red,Primary Blue,Primary Yellow,White|Powder Blue,Lilac,Baby Pink,Pearl White',
+ 'PATCHES & STICKERS':'Hot Pink,Kelly Green,Sunshine Yellow,Black|Coral,Turquoise,Sunshine Yellow,White|Royal Purple,Hot Pink,Lime,Gold|Fire Red,Cobalt Blue,Sunshine Yellow,White|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Tangerine,Fuchsia,Turquoise,White|Primary Red,Primary Blue,Primary Green,Primary Yellow|Baby Pink,Baby Blue,Butter Yellow,White|Cotton Candy Pink,Lilac,Baby Blue,Gold',
+ 'ANTHROPOMORPHIC OBJECTS':'Hot Pink,Turquoise,Sunshine Yellow,White|Tangerine,Royal Purple,Lime,White|Coral,Mint,Lavender,Lemon Yellow|Fire Red,Cobalt Blue,Sunshine Yellow,White|Hot Pink,Kelly Green,Gold,Black|Magenta,Cyan,Lemon Yellow,Black|Primary Red,Primary Blue,Primary Yellow,White|Primary Red,Primary Blue,Primary Green,Primary Yellow|Baby Pink,Baby Blue,Butter Yellow,White|Seafoam,Baby Pink,Butter Yellow,White',
+ 'GREEK LIFE':'Hot Pink,Kelly Green,Gold,White|Crimson,Cream,Gold,White|Royal Blue,White,Gold,Black|Royal Purple,Gold,Black,White|Black,Old Gold,White|Crimson,Cream,Black|Royal Blue,Gold,White|Chocolate,Gold,White',
+ 'HBCU CULTURE':'Maroon,Gold,White|Royal Blue,Gold,White|Kelly Green,Gold,White,Black|Royal Purple,Gold,White|Crimson,Gold,Black|Navy,Orange,White|Maroon,White,Black',
+ 'FRIENDS & BFFS':'Hot Pink,Turquoise,Sunshine Yellow,White|Lilac,Pastel Mint,Pastel Peach,White|Coral,Turquoise,Gold,White|Royal Purple,Hot Pink,Gold,Black|Tangerine,Fuchsia,Turquoise,White|Baby Pink,Baby Blue,Butter Yellow,White|Primary Red,Primary Blue,Primary Yellow,White',
+ 'COUPLES & LOVE':'Ruby Red,Gold,Black,White|Blush Pink,Champagne Gold,Ivory,Black|Emerald,Champagne Gold,Ivory,Black|Royal Purple,Gold,Ivory|Powder Blue,Lilac,Baby Pink,Pearl White|Sapphire,Gold,White',
+ 'AI & CREATORS':'Electric Blue,Hot Pink,Cyan,Black|Royal Purple,Cyan,Gold,Black|Hot Pink,Kelly Green,Gold,Black|Cobalt Blue,Tangerine,White,Black|Lilac,Electric Blue,Hot Pink,White|Primary Red,Primary Blue,Primary Yellow,White',
+ 'KIDS & PLAY':'Primary Red,Primary Blue,Primary Yellow,White|Primary Red,Primary Blue,Primary Green,Primary Yellow|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Baby Pink,Baby Blue,Butter Yellow,White|Hot Pink,Turquoise,Sunshine Yellow,White|Tangerine,Royal Purple,Lime,White|Coral,Turquoise,Sunshine Yellow,White',
+ 'CRAZY & UNEXPECTED':'Hot Pink,Lime,Cyan,Black|Tangerine,Royal Purple,Lime,White|Primary Red,Primary Blue,Primary Yellow,White|Magenta,Cyan,Lemon Yellow,Black|Electric Blue,Neon Orange,Hot Pink,White|Bubblegum Pink,Mint,Lavender,Lemon Yellow',
+ 'JOKES & HUMOR':'Hot Pink,Turquoise,Sunshine Yellow,White|Tangerine,Royal Purple,Lime,White|Fire Red,Cobalt Blue,Sunshine Yellow,White|Magenta,Cyan,Lemon Yellow,Black|Coral,Mint,Lavender,Lemon Yellow|Hot Pink,Kelly Green,Gold,Black|Primary Red,Primary Blue,Primary Yellow,White|Primary Red,Primary Yellow,Primary Blue,Black|Baby Pink,Baby Blue,Butter Yellow,White',
+ 'TYPOGRAPHY ART':'Hot Pink,Kelly Green,Gold,Black|Royal Purple,Hot Pink,Gold,Black|Coral,Turquoise,Sunshine Yellow,White|Fire Red,Cobalt Blue,Sunshine Yellow,White|Emerald,Hot Pink,Gold,Black|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Tangerine,Fuchsia,Turquoise,White|Burnt Orange,Deep Teal,Hot Pink,Gold|Electric Blue,Hot Pink,Lime,Black|Ruby Red,Hot Pink,Gold,White|Primary Red,Primary Blue,Primary Yellow,White|Primary Red,Primary Blue,Primary Green,Primary Yellow|Lilac,Pastel Mint,Pastel Peach,White|Cotton Candy Pink,Lilac,Baby Blue,Gold|Seafoam,Baby Pink,Butter Yellow,White',
+ 'BRAND CAMPAIGN':'Hot Pink,Kelly Green,Gold,Black|Fire Red,Cobalt Blue,Sunshine Yellow,White|Cobalt Blue,Tangerine,Hot Pink,White|Magenta,Teal,Gold,White|Primary Red,Primary Yellow,Primary Blue,Black|Lilac,Pastel Mint,Pastel Peach,White',
+ 'PRODUCT ADVERTISEMENT':'Tangerine,Cobalt Blue,Hot Pink,White|Hot Pink,Lime,Turquoise,White|Fire Red,Sunshine Yellow,Cobalt Blue,White|Turquoise,Coral,Sunshine Yellow,White|Primary Red,Primary Blue,Primary Yellow,White|Seafoam,Baby Pink,Butter Yellow,White',
+ 'DIGITAL PRODUCT PROMO':'Lavender,Mint,Hot Pink,White|Electric Blue,Hot Pink,Lime,White|Teal,Coral,Lemon Yellow,White|Royal Purple,Turquoise,Hot Pink,White|Primary Blue,Primary Yellow,Primary Green,White|Lilac,Pastel Mint,Pastel Peach,White|Powder Blue,Lilac,Baby Pink,Pearl White',
+ 'RETRO CULTURE':'Burnt Orange,Mustard,Deep Teal,Hot Pink|Hot Pink,Turquoise,Sunshine Yellow,Black|Tangerine,Magenta,Royal Purple,Sunshine Yellow|Fire Red,Turquoise,Mustard,Cream|Primary Red,Primary Yellow,Primary Blue,Black',
+ 'SPORTS HYPE':'Fire Red,Cobalt Blue,Gold,Black|Royal Blue,Orange,Sunshine Yellow,White|Kelly Green,Gold,Fire Red,Black|Electric Blue,Neon Orange,Lime,Black|Navy,Crimson,Gold,White|Primary Red,Primary Blue,Primary Yellow,White|Primary Red,Primary Yellow,Primary Blue,Black',
+ 'PARTY / CELEBRATION':'Hot Pink,Turquoise,Royal Purple,Gold|Royal Purple,Hot Pink,Sunshine Yellow,Gold|Bubblegum Pink,Mint,Lavender,Lemon Yellow|Coral,Turquoise,Sunshine Yellow,Hot Pink|Primary Red,Primary Blue,Primary Green,Primary Yellow|Baby Pink,Baby Blue,Butter Yellow,White|Cotton Candy Pink,Lilac,Baby Blue,Gold',
+ 'FOOD & BEVERAGE COMMERCIAL':'Fire Red,Sunshine Yellow,Kelly Green,White|Coral,Lemon Yellow,Mint,Hot Pink|Burnt Orange,Ruby Red,Sunshine Yellow,Cream|Peach,Hot Pink,Lime,White|Tangerine,Turquoise,Sunshine Yellow,White|Primary Red,Primary Blue,Primary Yellow,White|Seafoam,Baby Pink,Butter Yellow,White|Pastel Peach,Pastel Mint,Butter Yellow,Gold',
  'LUXURY LIFESTYLE':'Emerald,Ruby Red,Gold,Black|Sapphire,Emerald,Gold,Black|Ruby Red,Royal Purple,Gold,Black|Hot Pink,Emerald,Gold,Black|Royal Purple,Sapphire,Champagne Gold,Black',
  'MUSIC / ENTERTAINMENT':'Royal Purple,Magenta,Gold,Black|Electric Blue,Hot Pink,Turquoise,Black|Ruby Red,Royal Purple,Gold,Black|Deep Teal,Amber,Magenta,Black',
- 'TRAVEL / DESTINATION':'Turquoise,Coral,Sunshine Yellow,White|Terracotta,Turquoise,Sunshine Yellow,White|Sunset Orange,Hot Pink,Sapphire,Gold|Emerald,Turquoise,Coral,White',
- 'SURREAL CREATIVE CONCEPT':'Lavender,Peach,Aqua,Hot Pink|Royal Purple,Turquoise,Hot Pink,Gold|Sapphire,Magenta,Lime,Gold',
- 'WELLNESS / SELF-CARE':'Hot Pink,Tangerine,Lime,White|Turquoise,Coral,Sunshine Yellow,White|Lavender,Hot Pink,Mint,Gold|Emerald,Aqua,Hot Pink,Gold|Sunset Orange,Fuchsia,Turquoise,White',
- 'TECH / FUTURISTIC':'Electric Blue,Cyan,Hot Pink,Black|Royal Purple,Hot Pink,Cyan,Black|Neon Green,Electric Blue,Royal Purple,Black',
- 'EDUCATION / TEACHER LIFE':'Fire Red,Cobalt Blue,Sunshine Yellow,White|Kelly Green,Gold,Fire Red,White|Hot Pink,Turquoise,Lemon Yellow,White|Royal Purple,Lime,Gold,White|Tangerine,Cobalt Blue,Kelly Green,White',
- 'SCHOOL SPIRIT / GRADUATION':'Kelly Green,Gold,White,Black|Navy,Crimson,Gold,White|Royal Blue,Orange,Gold,White|Royal Purple,Lavender,Gold,White|Fire Red,Gold,Black,White',
- 'FAMILY REUNION':'Fire Red,Royal Blue,Sunshine Yellow,White|Kelly Green,Tangerine,Gold,White|Tangerine,Turquoise,Hot Pink,White|Royal Purple,Turquoise,Gold,White',
- 'FAMILY LOVE':'Coral,Turquoise,Sunshine Yellow,White|Hot Pink,Sapphire,Gold,White|Peach,Mint,Lavender,Hot Pink|Ruby Red,Hot Pink,Gold,White',
- 'CHRISTMAS / WINTER':'Ruby Red,Emerald,Gold,White|Crimson,Pine Green,Gold,Ivory|Icy Blue,Sapphire,Chrome Silver,White|Hot Pink,Emerald,Gold,White|Royal Purple,Ruby Red,Gold,White',
+ 'TRAVEL / DESTINATION':'Turquoise,Coral,Sunshine Yellow,White|Terracotta,Turquoise,Sunshine Yellow,White|Sunset Orange,Hot Pink,Sapphire,Gold|Emerald,Turquoise,Coral,White|Seafoam,Baby Pink,Butter Yellow,White',
+ 'SURREAL CREATIVE CONCEPT':'Lavender,Peach,Aqua,Hot Pink|Royal Purple,Turquoise,Hot Pink,Gold|Sapphire,Magenta,Lime,Gold|Lilac,Pastel Mint,Pastel Peach,White|Cotton Candy Pink,Lilac,Baby Blue,Gold',
+ 'WELLNESS / SELF-CARE':'Hot Pink,Tangerine,Lime,White|Turquoise,Coral,Sunshine Yellow,White|Lavender,Hot Pink,Mint,Gold|Emerald,Aqua,Hot Pink,Gold|Sunset Orange,Fuchsia,Turquoise,White|Lilac,Pastel Mint,Pastel Peach,White|Seafoam,Baby Pink,Butter Yellow,White|Pastel Peach,Pastel Mint,Butter Yellow,Gold',
+ 'TECH / FUTURISTIC':'Electric Blue,Cyan,Hot Pink,Black|Royal Purple,Hot Pink,Cyan,Black|Neon Green,Electric Blue,Royal Purple,Black|Primary Red,Primary Yellow,Primary Blue,Black',
+ 'EDUCATION / TEACHER LIFE':'Fire Red,Cobalt Blue,Sunshine Yellow,White|Kelly Green,Gold,Fire Red,White|Hot Pink,Turquoise,Lemon Yellow,White|Royal Purple,Lime,Gold,White|Tangerine,Cobalt Blue,Kelly Green,White|Primary Red,Primary Blue,Primary Yellow,White|Primary Blue,Primary Yellow,Primary Green,White|Primary Red,Primary Blue,Primary Green,Primary Yellow|Baby Pink,Baby Blue,Butter Yellow,White',
+ 'SCHOOL SPIRIT / GRADUATION':'Kelly Green,Gold,White,Black|Navy,Crimson,Gold,White|Royal Blue,Orange,Gold,White|Royal Purple,Lavender,Gold,White|Fire Red,Gold,Black,White|Primary Red,Primary Blue,Primary Yellow,White',
+ 'FAMILY REUNION':'Fire Red,Royal Blue,Sunshine Yellow,White|Kelly Green,Tangerine,Gold,White|Tangerine,Turquoise,Hot Pink,White|Royal Purple,Turquoise,Gold,White|Primary Red,Primary Blue,Primary Yellow,White|Primary Blue,Primary Yellow,Primary Green,White|Lilac,Pastel Mint,Pastel Peach,White',
+ 'FAMILY LOVE':'Coral,Turquoise,Sunshine Yellow,White|Hot Pink,Sapphire,Gold,White|Peach,Mint,Lavender,Hot Pink|Ruby Red,Hot Pink,Gold,White|Baby Pink,Baby Blue,Butter Yellow,White|Lilac,Pastel Mint,Pastel Peach,White|Powder Blue,Lilac,Baby Pink,Pearl White',
+ 'CHRISTMAS / WINTER':'Ruby Red,Emerald,Gold,White|Crimson,Pine Green,Gold,Ivory|Icy Blue,Sapphire,Chrome Silver,White|Hot Pink,Emerald,Gold,White|Royal Purple,Ruby Red,Gold,White|Powder Blue,Lilac,Baby Pink,Pearl White',
  'FALL / THANKSGIVING':'Burnt Orange,Mustard,Deep Red,Deep Teal|Pumpkin Orange,Plum,Burnt Orange,Gold|Pumpkin Orange,Olive Green,Ruby Red,Mustard|Burnt Orange,Hot Pink,Plum,Mustard',
  'HALLOWEEN':'Pumpkin Orange,Royal Purple,Lime,Black|Neon Orange,Hot Pink,Royal Purple,Black|Royal Purple,Electric Lime,Pumpkin Orange,Black',
- 'SPRING / EASTER':'Bubblegum Pink,Mint,Lavender,Lemon Yellow|Hot Pink,Kelly Green,Sunshine Yellow,White|Peach,Aqua,Lavender,Hot Pink|Lavender,Sunshine Yellow,Mint,Hot Pink',
- 'SUMMER / 4TH OF JULY':'Fire Red,Cobalt Blue,Gold,White|Coral,Turquoise,Sunshine Yellow,White|Hot Pink,Tangerine,Lime,White|Turquoise,Hot Pink,Sunshine Yellow,White',
- 'VALENTINE’S DAY':'Ruby Red,Hot Pink,Gold,White|Hot Pink,Ruby Red,Blush Pink,Gold|Hot Pink,Lavender,Fuchsia,Gold|Ruby Red,Fuchsia,Coral,White'
+ 'SPRING / EASTER':'Bubblegum Pink,Mint,Lavender,Lemon Yellow|Hot Pink,Kelly Green,Sunshine Yellow,White|Peach,Aqua,Lavender,Hot Pink|Lavender,Sunshine Yellow,Mint,Hot Pink|Baby Pink,Baby Blue,Butter Yellow,White|Lilac,Pastel Mint,Pastel Peach,White|Seafoam,Baby Pink,Butter Yellow,White|Powder Blue,Lilac,Baby Pink,Pearl White',
+ 'SUMMER / 4TH OF JULY':'Fire Red,Cobalt Blue,Gold,White|Coral,Turquoise,Sunshine Yellow,White|Hot Pink,Tangerine,Lime,White|Turquoise,Hot Pink,Sunshine Yellow,White|Primary Red,Primary Blue,Primary Yellow,White|Seafoam,Baby Pink,Butter Yellow,White',
+ 'VALENTINE’S DAY':'Ruby Red,Hot Pink,Gold,White|Hot Pink,Ruby Red,Blush Pink,Gold|Hot Pink,Lavender,Fuchsia,Gold|Ruby Red,Fuchsia,Coral,White|Cotton Candy Pink,Lilac,Baby Blue,Gold|Powder Blue,Lilac,Baby Pink,Pearl White'
 };
 const CAST={
  'BEAUTY BRAND':'beauty influencer|glam makeup artist|woman pampering herself at her vanity',
@@ -623,6 +670,7 @@ const CAST={
  'COMMUNITY EVENTS':'team of volunteers|community organizer',
  'SISTERHOOD & GREEK LIFE':'sorority sisters',
  'PATCHES & STICKERS':'woman with a confident pose|classroom teacher',
+ 'KIDS & PLAY':'little girl|little boy|kids at play',
  'TYPOGRAPHY ART':'stylish woman|fashion model|graphic designer|group of friends',
  'BRAND CAMPAIGN':'brand model|fashion designer',
  'CHRISTMAS / WINTER':'woman in a festive holiday outfit|family in matching holiday pajamas|kids in matching holiday pajamas',
@@ -653,7 +701,7 @@ const themes={
  'Patches & Stickers':['PATCHES & STICKERS'],
  'Typography':['TYPOGRAPHY ART']
 };
-const FLYER_TYPES=['PARTY / CELEBRATION','FAMILY REUNION','SCHOOL SPIRIT / GRADUATION','CREATOR / ENTREPRENEUR','BRAND CAMPAIGN','MUSIC / ENTERTAINMENT','FOOD & BEVERAGE COMMERCIAL','EDUCATION / TEACHER LIFE','CHRISTMAS / WINTER','FALL / THANKSGIVING','HALLOWEEN','SPRING / EASTER','SUMMER / 4TH OF JULY','VALENTINE’S DAY','FAITH & CHURCH','COMMUNITY EVENTS','SISTERHOOD & GREEK LIFE','CAREER & PROFESSIONAL','WELLNESS / SELF-CARE'];
+const FLYER_TYPES=['KIDS & PLAY','GREEK LIFE','HBCU CULTURE','FRIENDS & BFFS','COUPLES & LOVE','AI & CREATORS','PARTY / CELEBRATION','FAMILY REUNION','SCHOOL SPIRIT / GRADUATION','CREATOR / ENTREPRENEUR','BRAND CAMPAIGN','MUSIC / ENTERTAINMENT','FOOD & BEVERAGE COMMERCIAL','EDUCATION / TEACHER LIFE','CHRISTMAS / WINTER','FALL / THANKSGIVING','HALLOWEEN','SPRING / EASTER','SUMMER / 4TH OF JULY','VALENTINE’S DAY','FAITH & CHURCH','COMMUNITY EVENTS','SISTERHOOD & GREEK LIFE','CAREER & PROFESSIONAL','WELLNESS / SELF-CARE'];
 for(const p of profiles)if(FLYER_TYPES.includes(p.type))p.outputs.push('Flyer','Flyer');
 const POP={
  light:[
@@ -690,7 +738,13 @@ const FONTS={
   'MUSIC / ENTERTAINMENT':['flickering neon-tube script on a dark brick wall','vinyl-record grooved chrome letters'],
   'FOOD & BEVERAGE COMMERCIAL':['juicy, glossy 3D letters made to look edible','hand-painted retro diner sign letters with marquee bulbs'],
   'FAMILY REUNION':['arched varsity reunion-shirt letters with a bold outline','warm hand-painted sign letters on a ribbon banner'],
-  'JOKES & HUMOR':['bold meme-style block letters with a thick outline and a comic pop burst behind them','chunky cartoon caption letters with a playful bounce and a speech-bubble frame'],
+  'GREEK LIFE':['bold stitched chenille block letters with a satin outline (no Greek letters)','polished gold-foil serif capitals on a ribbon banner'],
+ 'HBCU CULTURE':['arched collegiate varsity letters in chenille with stitched outlines','marching-band style block letters with brass-gold metallic trim'],
+ 'COUPLES & LOVE':['flowing gold-foil script paired with clean, widely spaced serif capitals'],
+ 'AI & CREATORS':['sleek glowing tech sans letters with a holographic edge','bold extruded 3D sans letters with circuit-line details'],
+ 'KIDS & PLAY':['chunky toy-block letters in bright, glossy plastic colors','squishy bubble letters that look like soft plush toys'],
+ 'CRAZY & UNEXPECTED':['explosive comic-book letters bursting out of a starburst with motion lines','wobbly, oversized cartoon letters that look like they are mid-fall, with a bouncy shadow'],
+ 'JOKES & HUMOR':['bold meme-style block letters with a thick outline and a comic pop burst behind them','chunky cartoon caption letters with a playful bounce and a speech-bubble frame'],
  'RETRO CULTURE':['70s groovy letters with stacked rainbow outlines','80s chrome-and-neon arcade letters with a starburst']
  },
  pair:['Set the most important word much larger in a contrasting style, so the phrase reads like a designed headline, not a single font.','Pair the main word in this style with the supporting words in a clean, bold sans for contrast.','Arrange the words at different sizes and angles, layered and overlapping slightly, like a custom lettering piece.']
@@ -731,17 +785,24 @@ const THEME={
  'CAREER & PROFESSIONAL':['Career & Business','a professional who is great at what they do','BOOK YOUR APPOINTMENT|CALL TODAY|SCHEDULE YOUR CONSULTATION'],
  'PATCHES & STICKERS':['Patches & Stickers','a fun collectible design with one clear personality',''],
  'ANTHROPOMORPHIC OBJECTS':['Objects With Personality','an everyday object with a big, funny personality that matches the phrase',''],
+ 'GREEK LIFE':['Greek Life','brotherhood, sisterhood, service and the traditions of Black Greek life','JOIN US FOR THE PROBATE|SUPPORT OUR SERVICE PROJECT|RSVP FOR FOUNDERS’ DAY'],
+ 'HBCU CULTURE':['HBCU Culture','HBCU pride, homecoming and the culture of the yard','SEE YOU AT HOMECOMING|SUPPORT HBCUS|GRAB YOUR TAILGATE PASS'],
+ 'FRIENDS & BFFS':['Friends & BFFs','friendship, fun and the people who feel like family','TAG YOUR BESTIE|BOOK THE GIRLS’ TRIP|RSVP TO THE PARTY'],
+ 'COUPLES & LOVE':['Couples & Love','Black love, romance and real partnership','BOOK YOUR DATE NIGHT|SAVE THE DATE|TAG YOUR PERSON'],
+ 'AI & CREATORS':['AI & Creators','creators and entrepreneurs using AI to build, design and grow','JOIN THE WORKSHOP|START CREATING WITH AI|GRAB YOUR SEAT'],
+ 'KIDS & PLAY':['Kids & Play','kids, toys and the pure joy of playtime','RSVP FOR THE PLAYDATE|BRING THE KIDS|SHOP THE TOYS'],
+ 'CRAZY & UNEXPECTED':['Crazy & Unexpected','a wild, over-the-top moment that is so extra it’s hilarious','TAG SOMEONE WHO WOULD DO THIS|SEND THIS TO THE GROUP CHAT|SHARE IF THIS IS SO YOU'],
  'JOKES & HUMOR':['Jokes & Humor','a funny, relatable moment where the picture itself delivers the punchline','TAG SOMEONE WHO DOES THIS|SEND THIS TO THE GROUP CHAT|SHARE IF THIS IS YOU'],
  'TYPOGRAPHY ART':['Typography Art','the phrase itself as the artwork','']
 };
 const CTA_OUTPUTS=new Set(['Flyer','Invitation','Billboard','Website Hero','App Promotion','Product Advertisement','Brand Campaign','Menu Board','Yard Sign','Business Card Design','Concert Poster','Program Cover']);
 const VIBE_BLOCK={
- 'Edgy':['JOKES & HUMOR','FAITH & CHURCH','FAMILY LOVE','VALENTINE’S DAY','SPRING / EASTER','WELLNESS / SELF-CARE','CHRISTMAS / WINTER','FALL / THANKSGIVING','FAMILY REUNION','EDUCATION / TEACHER LIFE','BEAUTY BRAND','LUXURY LIFESTYLE'],
- 'Urban':['JOKES & HUMOR','FAITH & CHURCH','FAMILY LOVE','SPRING / EASTER','VALENTINE’S DAY','WELLNESS / SELF-CARE','LUXURY LIFESTYLE','CHRISTMAS / WINTER','FALL / THANKSGIVING'],
- 'Professional':['JOKES & HUMOR','PARTY / CELEBRATION','FAMILY REUNION','FAMILY LOVE','HALLOWEEN','VALENTINE’S DAY','SPRING / EASTER','CHRISTMAS / WINTER','FALL / THANKSGIVING','SUMMER / 4TH OF JULY','RETRO CULTURE','SURREAL CREATIVE CONCEPT','ANTHROPOMORPHIC OBJECTS','PATCHES & STICKERS','SPORTS HYPE','MUSIC / ENTERTAINMENT'],
- 'Classy':['JOKES & HUMOR','HALLOWEEN','SPORTS HYPE','PATCHES & STICKERS','ANTHROPOMORPHIC OBJECTS','RETRO CULTURE','URBAN EDITORIAL'],
- 'Glam':['JOKES & HUMOR','SPORTS HYPE','COMMUNITY EVENTS','EDUCATION / TEACHER LIFE','HALLOWEEN','FAITH & CHURCH','TECH / FUTURISTIC'],
- 'Informative':['JOKES & HUMOR','SURREAL CREATIVE CONCEPT','PATCHES & STICKERS','ANTHROPOMORPHIC OBJECTS','TYPOGRAPHY ART','MUSIC / ENTERTAINMENT','LUXURY LIFESTYLE'],
+ 'Edgy':['KIDS & PLAY','CRAZY & UNEXPECTED','COUPLES & LOVE','FRIENDS & BFFS','JOKES & HUMOR','FAITH & CHURCH','FAMILY LOVE','VALENTINE’S DAY','SPRING / EASTER','WELLNESS / SELF-CARE','CHRISTMAS / WINTER','FALL / THANKSGIVING','FAMILY REUNION','EDUCATION / TEACHER LIFE','BEAUTY BRAND','LUXURY LIFESTYLE'],
+ 'Urban':['KIDS & PLAY','CRAZY & UNEXPECTED','JOKES & HUMOR','FAITH & CHURCH','FAMILY LOVE','SPRING / EASTER','VALENTINE’S DAY','WELLNESS / SELF-CARE','LUXURY LIFESTYLE','CHRISTMAS / WINTER','FALL / THANKSGIVING'],
+ 'Professional':['KIDS & PLAY','CRAZY & UNEXPECTED','FRIENDS & BFFS','COUPLES & LOVE','GREEK LIFE','HBCU CULTURE','JOKES & HUMOR','PARTY / CELEBRATION','FAMILY REUNION','FAMILY LOVE','HALLOWEEN','VALENTINE’S DAY','SPRING / EASTER','CHRISTMAS / WINTER','FALL / THANKSGIVING','SUMMER / 4TH OF JULY','RETRO CULTURE','SURREAL CREATIVE CONCEPT','ANTHROPOMORPHIC OBJECTS','PATCHES & STICKERS','SPORTS HYPE','MUSIC / ENTERTAINMENT'],
+ 'Classy':['KIDS & PLAY','CRAZY & UNEXPECTED','JOKES & HUMOR','HALLOWEEN','SPORTS HYPE','PATCHES & STICKERS','ANTHROPOMORPHIC OBJECTS','RETRO CULTURE','URBAN EDITORIAL'],
+ 'Glam':['KIDS & PLAY','CRAZY & UNEXPECTED','JOKES & HUMOR','SPORTS HYPE','COMMUNITY EVENTS','EDUCATION / TEACHER LIFE','HALLOWEEN','FAITH & CHURCH','TECH / FUTURISTIC'],
+ 'Informative':['KIDS & PLAY','CRAZY & UNEXPECTED','COUPLES & LOVE','JOKES & HUMOR','SURREAL CREATIVE CONCEPT','PATCHES & STICKERS','ANTHROPOMORPHIC OBJECTS','TYPOGRAPHY ART','MUSIC / ENTERTAINMENT','LUXURY LIFESTYLE'],
  'Playful':['LUXURY LIFESTYLE','CAREER & PROFESSIONAL','FAITH & CHURCH'],
  'Funny':[]
 };
@@ -751,7 +812,11 @@ function vibeFor(type){
   return pick(Math.random()<.4||!rest.length?fun:rest);
 }
 const FUNNY_CTA={
+ 'KIDS & PLAY':'BRING SNACKS. LOTS OF SNACKS.|NAP TIME NOT INCLUDED',
+ 'CRAZY & UNEXPECTED':'TAG SOMEONE WHO WOULD DO THIS|SEND THIS TO THE GROUP CHAT|SHARE IF THIS IS SO YOU',
  'JOKES & HUMOR':'TAG SOMEONE WHO DOES THIS|SEND THIS TO THE GROUP CHAT|SHARE IF THIS IS YOU',
+ 'HBCU CULTURE':'COME FOR THE GAME, STAY FOR THE BAND|TAILGATE STARTS AT 7 A.M. (YES, A.M.)',
+ 'FRIENDS & BFFS':'RSVP OR WE’RE TELLING EVERYBODY|BRING SNACKS AND GOSSIP',
  'FAMILY REUNION':'RSVP OR AUNTIE WILL CALL YOU|BRING A DISH, NOT DRAMA|PULL UP OR PAY UP|NO PLUS-ONES YOU MET LAST WEEK',
  'FAMILY LOVE':'CALL YOUR MAMA. NO, REALLY.|TAG THE FAVORITE CHILD',
  'PARTY / CELEBRATION':'RSVP OR MISS OUT FOREVER|COME FOR THE CAKE, STAY FOR THE CAKE|DRESS CODE: SHOW OUT',
@@ -769,7 +834,9 @@ const FUNNY_CTA={
  'SUMMER / 4TH OF JULY':'BRING YOUR OWN LAWN CHAIR|DON’T TOUCH THE GRILL',
  '*':'DON’T BE THE ONE WHO MISSED IT|SERIOUSLY, DON’T MISS THIS|YOU KNOW YOU WANT TO'
 };
-function wildCard(p,isPerson){
+const CRAZY_WILD=['Add a completely unexpected cameo: a llama in tiny sunglasses photobombing from the edge of the frame.','Make the weather dramatically, hilariously wrong for the scene, like a tiny rain cloud hovering over just one person.','Add a background character wildly overreacting to something small, mouth open, hands on head.','Make one prop hilariously oversized, like a giant spoon or a comically huge phone, and treat it like it’s normal.','Add a confused goose in a bow tie wandering through the scene like it belongs there.','Have a tiny cartoon version of the main character in the corner, rolling its eyes.'];
+function wildCard(p,isPerson,crazy){
+  if(crazy&&Math.random()<.6)return pick(CRAZY_WILD);
   const items=p.items.filter(x=>!x.person).map(x=>x.name);
   const w=['Hide one tiny, funny surprise detail somewhere in the scene that rewards a second look.','Make the headline lettering oversized and a little bit extra, while keeping every word readable.','Add a burst of confetti or sparkle going off mid-moment, like the photo caught the best second of the party.'];
   if(items.length)w.push(`Add a cameo: a tiny ${pick(items)} brought to life as a cheeky little character, photobombing from the corner.`);
@@ -787,6 +854,24 @@ function lightFor(scene,isolated){
   return [0,1,4];
 }
 const JOKE={
+ 'grandma DJing a packed rooftop party in giant sunglasses':'GRANDMA’S ON THE ONES AND TWOS|SHE’S 78 AND STILL OUTPARTYING YOU',
+ 'man arriving at the cookout on a horse, holding a pan of mac and cheese':'I BROUGHT THE MAC. YOU’RE WELCOME.|MAKE AN ENTRANCE',
+ 'auntie in a superhero cape guarding the last slice of sweet potato pie':'NOBODY TOUCHES THE PIE|AUNTIE TO THE RESCUE',
+ 'teacher surfing a giant inflatable flamingo down the school hallway on the last day':'LAST DAY OF SCHOOL ENERGY|SUMMER STARTS NOW, BYE!',
+ 'church usher directing late arrivals like an air-traffic controller with light-up wands':'SERVICE STARTED 5 MINUTES AGO|THIS SEAT IS SAVED, BABY',
+ 'woman getting her nails done while riding a roller coaster':'NOTHING STOPS THE NAIL APPOINTMENT|BOOKED AND BUSY',
+ 'dad at the grill wearing a chef hat and swim goggles because of the smoke':'GRILL MASTER, SAFETY FIRST|THE SMOKE IS PART OF THE FLAVOR',
+ 'barber giving a perfect line-up in the middle of a wild windstorm':'THE LINE-UP STAYS CRISP|NO WEATHER CAN STOP THIS CUT',
+ 'woman pushing a giant inflatable dinosaur in a shopping cart through the grocery store':'DON’T ASK. JUST LET ME SHOP.|IMPULSE BUY OF THE YEAR',
+ 'grandpa on roller skates leading a soul train line':'GRANDPA STILL GOT IT|MAKE WAY FOR THE LEGEND',
+ 'man hiding from a meeting inside a giant potted plant':'I’M NOT HERE. I’M A PLANT.|OUT OF OFFICE (EMOTIONALLY)',
+ 'teacher holding back an avalanche of permission slips':'PERMISSION SLIP SEASON|SEND HELP AND COFFEE',
+ 'couple arriving at their wedding reception on a giant swan float':'WE DID IT OUR WAY|MR. AND MRS. EXTRA',
+ 'mom sprinting in heels to catch the ice cream truck':'NOT TODAY, ICE CREAM TRUCK|MOM MODE: ACTIVATED',
+ 'woman with a perfect silk press standing calmly in the rain under a giant umbrella hat':'PROTECT THE PRESS AT ALL COSTS|HUMIDITY CAN’T HAVE ME',
+ 'man carrying all the grocery bags in one trip, wildly overloaded':'ONE TRIP OR DIE TRYING|I DON’T NEED HELP',
+ 'kids having a water balloon fight at a very fancy garden party':'THE FANCY PARTY DIDN’T STAND A CHANCE|SPLASH ZONE',
+ 'big sister using a megaphone to wake everyone up on Christmas morning':'IT’S CHRISTMAS, GET UP!|SANTA CAME, LET’S GO',
  'woman texting “I’m 5 minutes away” while still in her bonnet and robe':'ON MY WAY (I HAVEN’T LEFT)|5 MINUTES AWAY. ALLEGEDLY.',
  'auntie guarding the cookout plates':'WHO MADE THE POTATO SALAD?|PLATE POLICE ON DUTY|DON’T TOUCH THE MAC AND CHEESE',
  'man stuck in a meeting that should have been an email':'THIS COULD HAVE BEEN AN EMAIL|PER MY LAST EMAIL…',
@@ -804,6 +889,26 @@ const JOKE={
  'woman protecting her snacks from everyone in the house':'PROTECTING MY PEACE AND MY SNACKS|THESE ARE MY SNACKS. ASK FIRST.',
  'friends arguing about who’s the better cook':'I’M NOT ARGUING, I’M EXPLAINING WHY I’M RIGHT|MY MAMA’S RECIPE WINS'
 };
+const PASTELS=new Set(['Baby Pink','Baby Blue','Butter Yellow','Pastel Mint','Lilac','Pastel Peach','Seafoam','Powder Blue','Cotton Candy Pink','Blush Pink','Lavender','Mint','Bubblegum Pink','Peach','Pearl White']);
+const PRIMARIES=new Set(['Primary Red','Primary Blue','Primary Yellow','Primary Green']);
+function colorLine(pal){
+  const list=join(pal).toLowerCase();
+  if(pal.filter(x=>PASTELS.has(x)).length>=2)return `${list}: a soft, fresh pastel palette that still looks bright, clean and modern, with crisp highlights, gentle shadows and enough contrast for the lettering to pop. No muddy, gray, faded, sepia or washed-out tones.`;
+  if(pal.filter(x=>PRIMARIES.has(x)).length>=2)return `${list}: bold, pure primary colors, crisp and graphic, with strong contrast and clean color blocking. No muted, faded, sepia, beige or washed-out tones.`;
+  return `${list}, fully saturated and high contrast, with deep shadows and bright highlights. No muted, faded, sepia, beige or washed-out tones.`;
+}
+const MALE_RE=/\b(man|men|boy|boys|dad|uncle|grandfather|grandpa|son)\b|masculine men|a mix of men and women|couple:/;
+const MASC='Men and boys look masculine: masculine features, grooming, posture and body language, and men in sharp menswear. No makeup, no feminine styling and no feminine poses on men or boys.';
+const DOLLISH=new Set(['Fashion Doll 3D','Curvy Streetwear Doll','Luxury Chibi']);
+const MALE_DIR={Glam:'sharp, high-end red-carpet style with crisp, dramatic lighting, rich color and polished details',Classy:'luxe, high-end sophistication with rich jewel tones, tailored details and dramatic, moody lighting'};
+const SOROR_PALS=split('Salmon Pink,Apple Green,White|Crimson,Cream,White|Royal Blue,White|Royal Blue,Gold');
+const FRAT_PALS=split('Black,Old Gold|Crimson,Cream|Royal Purple,Old Gold|Royal Blue,White|Charcoal Brown,Gilded Gold');
+function greekPalette(type,name){
+  if(type!=='GREEK LIFE'&&type!=='SISTERHOOD & GREEK LIFE')return null;
+  if(/fraternity|brothers|frat\b|line brothers/.test(name))return pick(FRAT_PALS).split(',');
+  if(/sorority|sisters|soror/.test(name)||type==='SISTERHOOD & GREEK LIFE')return pick(SOROR_PALS).split(',');
+  return null;
+}
 const FORMAT={
  'Greeting Card':'Format: a printed 5x7 greeting card, shown standing upright on a styled tabletop with visible card-stock edges and a soft shadow. The card front has a modern, bold, full-bleed design with the phrase as the greeting.',
  'Invitation':'Format: a printed 5x7 invitation card on a styled flat lay with a matching envelope, with the phrase as the title and a clean details area that reads “DATE · TIME · LOCATION”.',
@@ -817,6 +922,7 @@ const FORMAT={
  'Magazine Cover':'Format: a portrait magazine cover with a bold masthead area, the phrase as the main cover line and a few small cover lines.',
  'Billboard':'Format: a wide roadside billboard, shown in its real-world setting.',
  'Poster':'Format: a 2:3 portrait poster.',
+ 'Lookbook Page':'Format: a modern fashion lookbook page with one large hero image and two smaller detail shots of the outfit, clean editorial layout.',
  'Concert Poster':'Format: a 2:3 portrait concert poster with a small line for the date and venue.',
  'Art Print':'Format: a 2:3 portrait art print.',
  'Wall Art Print':'Format: a framed art print hanging on a styled interior wall.',
@@ -862,6 +968,7 @@ function stylesFor(p,s,family){
   });
 }
 const YOUTH_RE=/\b(kid|kids|child|children|teen|teens|teenage|student|students|boy|girl|youth|high school|little)\b/;
+const MENSWEAR=['a tailored suit with a crisp open-collar shirt','a sharp blazer over a fitted tee with clean sneakers','a bomber jacket, dark denim and fresh sneakers','a crisp button-down with tailored trousers and leather shoes','elevated streetwear: a fitted hoodie, joggers and clean sneakers','a fitted polo, chinos and loafers','a denim jacket over a crewneck with dark jeans','a structured overshirt, slim pants and boots'];
 const ADULT_AGE=['20s','20s','20s','20s','30s','30s','30s','40s','40s','50s','60s'];
 const GLAM_W=['gorgeous','glamorous','stunning','beautiful','radiant'];
 const GLAM_M=['handsome','strikingly handsome','sharp, handsome','well-groomed, handsome'];
@@ -887,8 +994,21 @@ const FAM_LINEUPS=[
 const OLD_W=['short silver curls','a silver twist-out','a sleek gray bob','a silver afro','gray locs pinned up'];
 const OLD_M=['a salt-and-pepper beard and a close cut','a bald head and a neat gray beard','short gray waves','a gray fade and glasses'];
 const FAM_OUTFITS=['coordinated outfits in the same color family, each styled differently','mix-and-match outfits that coordinate without matching exactly','matching custom graphic tees with denim and fresh sneakers','dressy Sunday-best outfits','stylish athleisure in matching colors','smart-casual looks with one shared accent color','monochrome outfits, each person in a different shade'];
+let CUR_TYPE='',FAM_MIX=false;
+const ETH=[['Latina','Latino',['light brown','olive','warm tan','golden brown']],['Afro-Latina','Afro-Latino',['rich brown','warm caramel','light brown']],['East Asian','East Asian',['fair','light','warm beige']],['South Asian','South Asian',['warm brown','medium brown','golden']],['white','white',['fair','light','rosy']],['Middle Eastern','Middle Eastern',['olive','warm tan','light brown']],['Native American','Native American',['warm brown','copper','golden brown']],['biracial','biracial',['light brown','caramel','golden tan']]];
+const ALLSKIN=['deep brown','rich brown','warm caramel','light brown','olive','warm tan','golden','fair','light'];
+const hairWX=['long sleek waves','a glossy straight bob','long dark curls','a sleek high ponytail','soft beachy waves','a chic pixie cut'];
+const hairMX=['a short textured crop','a clean fade','short wavy hair','a neat undercut','slicked-back hair and a groomed beard'];
+const hairGX=['two neat braids','a high ponytail with a bow','long curly hair'];
+const hairBX=['short curly hair','a short crop','a clean fade'];
+function blackOnly(){return /GREEK LIFE|SISTERHOOD|HBCU/.test(CUR_TYPE);}
+function who(fem,share){
+  if(blackOnly()||Math.random()>=(share||.2))return {label:'Black',skin:pick(skin),black:true};
+  const e=pick(ETH);return {label:fem?e[0]:e[1],skin:pick(e[2]),black:false};
+}
+function mixedNote(){return (!blackOnly()&&Math.random()<.25)?'mostly Black, with a few people of other backgrounds':'Black';}
 function famMember(r){
-  const sk=pick(skin);
+  const sk=FAM_MIX?pick(ALLSKIN):pick(skin);
   switch(r){
     case 'mom':return `a ${pick(GLAM_W)} mom in her ${pick(['20s','30s','30s','40s'])} with ${sk} skin and ${pick(hairW)}`;
     case 'dad':return `a ${pick(GLAM_M)} dad in his ${pick(['20s','30s','30s','40s'])} with ${sk} skin and ${pick(hairM)}`;
@@ -922,46 +1042,61 @@ function famLineup(nm){
   return pick(FAM_LINEUPS).slice();
 }
 function familyDesc(nm){
+  FAM_MIX=!blackOnly()&&Math.random()<.12;
   const roles=famLineup(nm).map(r=>r==='adult cousin woman'?'auntie':r==='adult cousin man'?'uncle':r);
   const people=roles.filter(r=>r!=='family dog').length+(roles.includes('twin little girls')?1:0);
   const kids=roles.some(r=>/little|teen|baby|twin/.test(r));
   const outfit=/pajamas|Easter outfits/.test(nm)?'':`, dressed in ${pick(FAM_OUTFITS)}${kids?', with the kids in age-appropriate versions':''}`;
   const twins=roles.includes('twin little girls');
-  return ` (a Black family of ${people}: ${roles.map(famMember).join('; ')}. Every person has a distinct face and their own look${twins?' (only the twins share a face)':''}, with a natural family resemblance)${outfit}`;
+  return ` (${FAM_MIX?'a blended, multiracial':'a Black'} family of ${people}: ${roles.map(famMember).join('; ')}. Every person has a distinct face and their own look${twins?' (only the twins share a face)':''}, with a natural family resemblance)${outfit}`;
 }
 function describe(s){
   const nm=s.name;
-  let d=(plural.has(nm)||/^(sorority sisters|line sisters|best friends|friends|cousins|grandparents|siblings|kids|teens|teen cousins|teen volunteers)/.test(nm))?nm:art(nm);
+  let d=(plural.has(nm)||/^(sorority sisters|line sisters|best friends|friends|cousins|grandparents|siblings|kids|teens|teen cousins|teen volunteers|ladies|two |fraternity|line brothers|new members|Greek alumni|college students|alumni|fellas)/.test(nm))?nm:art(nm);
   if(!s.person)return d;
   const youth=YOUTH_RE.test(nm)&&!/college/.test(nm);
   const teenish=/teen|high school|seniors|homecoming/.test(nm);
   const youthGroup=youth&&/kids|students|team|choir|seniors|teens|teen cousins|volunteers|group/.test(nm)&&!/mother|father|grand/.test(nm);
-  if(!youthGroup&&!/big mama|grandma’s/.test(nm)&&/family|grand|mother|father|siblings|cousins/.test(nm)){
+  if(!youthGroup&&!/big mama|grandma’s|\bgrandma\b|\bgrandpa\b/.test(nm)&&/family|grand|mother|father|siblings|cousins/.test(nm)){
     d+=familyDesc(nm);
     return d;
   }
   if(youthGroup){
-    d+=` (Black ${teenish?'teens around 14 to 18':'kids around 6 to 11'}, a mix of boys and girls, each with a distinct face, a range of brown skin tones, varied hairstyles, all smiling and full of energy), dressed in trendy, age-appropriate outfits that fit the scene`;
+    const mx=mixedNote();
+    d+=` (${teenish?'teens around 14 to 18':'kids around 6 to 11'}, ${mx==='Black'?'Black':mx}, a mix of boys and girls, each with a distinct face, a range of brown skin tones, varied hairstyles, all smiling and full of energy), dressed in trendy, age-appropriate outfits that fit the scene`;
     return d;
   }
   if(youth){
     const g=/girl|queen|cheerleader|dress/.test(nm)?'girl':/boy|king|\bson\b/.test(nm)?'boy':(Math.random()<.5?'girl':'boy');
     const teen=teenish||(/student/.test(nm)&&Math.random()<.5);
     const age=teen?pick(['14','15','16','17']):pick(['6','7','8','9','10']);
-    d+=`, a Black ${teen?'teen ':''}${g} about ${age} years old with ${pick(skin)} skin, ${pick(g==='girl'?(teen?hairTG:hairG):hairB)} and a big, genuine smile, dressed in trendy, age-appropriate clothing that fits the scene`;
+    const W=who(g==='girl');
+    d+=`, ${art(W.label)} ${teen?'teen ':''}${g} about ${age} years old with ${W.skin} skin, ${pick(g==='girl'?(W.black?(teen?hairTG:hairG):hairGX):(W.black?hairB:hairBX))} and a big, genuine smile, dressed in trendy, age-appropriate clothing that fits the scene`;
     return d;
   }
-  if(/sisters|galentine/i.test(nm)){
-    d+=` (glamorous Black women ${Math.random()<.7?'in their 20s and 30s':'from their 20s to their 50s'}, each with a distinct face, a range of brown skin tones, and varied hairstyles and body types)`;
-  }else if(/group|couple|friends|court|volunteers|choir|team/.test(nm)){
-    d+=` (stylish Black adults ${Math.random()<.7?'in their 20s and 30s':'from their 20s to their 50s'}, a mix of fit, glam women and handsome men, each with a distinct face, a range of brown skin tones, and varied hairstyles and body types)`;
+  if(/\bcouple\b/.test(nm)){
+    const age=pick(['20s','30s','30s','40s','50s']);
+    const inter=!blackOnly()&&Math.random()<.18,herW=inter&&Math.random()<.5?who(true,1):{label:'Black',skin:pick(skin),black:true},hisW=inter&&herW.black?who(false,1):{label:'Black',skin:pick(skin),black:true};
+    d+=` (${inter?'an interracial couple':'a Black couple'}: ${art(pick(GLAM_W))} ${herW.label} woman in her ${age} with ${herW.skin} skin, ${pick(herW.black?hairW:hairWX)} and ${pick(['a fit, toned build','a curvy build','a slim build','a plus-size build'])}; and ${art(pick(GLAM_M))} ${hisW.label} man in his ${age} with ${hisW.skin} skin, ${pick(hisW.black?hairM:hairMX)} and ${pick(['a fit, muscular build','an athletic build','a broad build','a slim build'])}. Each has a distinct face, with real chemistry and warm affection; she is classy and never revealing, and he is in sharp, masculine menswear)`;
+    return d;
+  }
+  if(/brothers|guys’|fellas/.test(nm)){
+    d+=` (${mixedNote()==='Black'?'Black men':'men, mostly Black with a few of other backgrounds,'} ${Math.random()<.7?'in their 20s and 30s':'from their 20s to their 50s'}, handsome, masculine men in sharp, coordinated menswear, each with a distinct face, a range of brown skin tones, and varied hairstyles, beards and builds)`;
+    return d;
+  }
+  if(/sisters|galentine|ladies|girlfriends|majorettes|sorority members/i.test(nm)){
+    d+=` (glamorous ${mixedNote()==='Black'?'Black women':'women, mostly Black with a few of other backgrounds,'} ${Math.random()<.7?'in their 20s and 30s':'from their 20s to their 50s'}, each with a distinct face, a range of brown skin tones, and varied hairstyles and body types)`;
+  }else if(/group|friends|court|volunteers|choir|team|members|alumni|band|squad|students/.test(nm)){
+    d+=` (stylish adults, ${mixedNote()}, ${Math.random()<.7?'in their 20s and 30s':'from their 20s to their 50s'}, a mix of fit, glam women and handsome, masculine men in sharp menswear, each with a distinct face, a range of brown skin tones, and varied hairstyles and body types)`;
   }else{
     const g=genderOf(nm),w=g==='woman';
-    const ageTxt=/grandmother|grandfather|pastor|first lady|big mama|auntie|uncle/.test(nm)?pick(['40s','50s','60s']):pick(ADULT_AGE);
+    const ageTxt=/\bgrandma\b|\bgrandpa\b/.test(nm)?'70s':/grandmother|grandfather|pastor|first lady|big mama|auntie|uncle/.test(nm)?pick(['40s','50s','60s']):pick(ADULT_AGE);
     const build=/curvy/.test(nm)?'a curvy build':pick(w?['a fit, toned build','an athletic build','a curvy build','a slim build','a plus-size build']:['a fit, muscular build','an athletic build','a broad build','a slim build','a plus-size build']);
-    d=d+`, ${art(pick(w?GLAM_W:GLAM_M))} Black ${g} in ${w?'her':'his'} ${ageTxt} with ${pick(skin)} skin, ${pick(w?hairW:hairM)} and ${build}`;
+    const W=who(w);
+    d=d+`, ${art(pick(w?GLAM_W:GLAM_M))} ${W.label} ${g} in ${w?'her':'his'} ${ageTxt} with ${W.skin} skin, ${pick(w?(W.black?hairW:hairWX):(W.black?hairM:hairMX))} and ${build}`;
+    if(!w&&!/sweater|costume|outfit|pajamas|apron|robe|suit|scrubs|streetwear|uniform/.test(nm)){d+=`, dressed in sharp, masculine menswear that fits the role, like ${pick(MENSWEAR)}`;return d;}
   }
-  if(!/evening wear|sweater|dress|costume|outfit|pajamas|apron|robe|suit/.test(nm))d+=', dressed in modern, stylish, fashion-forward clothing that fits the role, classy and never revealing';
+  if(!/evening wear|sweater|dress|costume|outfit|pajamas|apron|robe|suit|uniform|gown/.test(nm))d+=', dressed in modern, stylish, fashion-forward clothing that fits the role, classy and never revealing';
   return d;
 }
 const TYPE={
@@ -972,7 +1107,7 @@ const TYPE={
  layouts:split('stacked|arched|wavy|circular badge|diagonal|staggered and bouncing|mixed-material letter collage, each letter a different material|word that wraps around the scene')
 };
 function genType(p,V,vName,family,K={}){
-  const F=K.F;
+  const F=K.F;CUR_TYPE=p.type;
   const pools={realistic:p.pools.realistic,cartoon:p.pools.cartoon,experimental:p.pools.experimental};
   const withChar=Math.random()<.35;
   const ch=(K.kS&&F)?F._ch:(withChar?{name:freshPick(split(CAST[p.type]),HIST.subjects),person:true}:null);
@@ -991,8 +1126,8 @@ function genType(p,V,vName,family,K={}){
   if(K.avoidPhrases&&K.avoidPhrases.includes(c.phrase)){c.info=null;const pool=[...p.phrases,...split(FUNNY[p.type]||'')].filter(x=>!K.avoidPhrases.includes(x));if(pool.length)c.phrase=pick(pool);}
   const collage=/collage/.test(c.layout);
   const build=collage?`built as ${c.size} in a ${c.layout}, mixing ${c.material} with other premium materials`:`built as ${c.size} made of ${c.material}, with ${art(c.texture)} texture and ${art(c.pattern)} pattern, arranged in ${art(c.layout)} layout`;
-  const dir=ch?V.dir:V.dir.replace('expressive, flattering faces, ','');
-  c.prompt=`Create ${art(c.output.toLowerCase()).replace("t-shirt","T-shirt")} where the typography is the star. Spell out “${c.phrase}” in ${c.typography} letterforms ${build}. Every letter must be complete, correctly spelled and easy to read. Theme: typography art, where the phrase itself is the artwork; the material, pattern, colors, accents and any character all match the meaning of the phrase so the piece feels like one idea. ${MODERN} ${CTA_OUTPUTS.has(c.output)?`Add a small call-to-action line, “${c.cta=pick(['SHOP THE PRINT','FOLLOW FOR MORE','TAG A FRIEND WHO NEEDS THIS'])}”, under the main word in a clean, contrasting style. `:''}${c.info?`Below it, add a clean info panel listing exactly: ${c.info.map((t,i)=>`“${i+1}. ${t}”`).join(', ')}. `:''}${ch?`Include ${c.subject}, posing with and interacting with the letters; ${/group|friends/.test(ch.name)?'the characters are':'the character is'} clearly visible and fully rendered, but the lettering stays the hero. `:''}${c.output==='T-Shirt Design'?'Present it as an isolated vignette on a clean background.':`Set it on ${art(c.scene)}.`} Overall vibe: ${vName.toLowerCase()}, ${dir}. Render it in ${art(c.style.toLowerCase()).replace(/\b3d\b/g,'3D')} style with ${art(c.mood.toLowerCase())} mood, with hyper-detailed material texture, glossy highlights and real cast shadows on every letter. Lighting: ${pick(POP.light)(...c.palette.filter(x=>!/^(White|Black|Ivory|Cream)$/.test(x)).concat(c.palette).slice(0,2).map(x=>x.toLowerCase()))}. Color: ${join(c.palette).toLowerCase()}, fully saturated and high contrast; no muted, faded, sepia, beige or washed-out tones. Add ${join(c.elements).toLowerCase()} as supporting accents. Use ${art(c.composition.toLowerCase())} composition. ${FORMAT[c.output]?FORMAT[c.output]+' ':''}No brand logos. Quality: high-end, magazine-cover and luxury ad campaign quality, 8K detail, razor-sharp focus and crisp, legible lettering.`;
+  const dir=ch?((MALE_RE.test(c.subject)&&!/group|friends/.test(ch.name)&&MALE_DIR[vName])?MALE_DIR[vName]:V.dir):V.dir.replace('expressive, flattering faces, ','');
+  c.prompt=`Create ${art(c.output.toLowerCase()).replace("t-shirt","T-shirt")} where the typography is the star. Spell out “${c.phrase}” in ${c.typography} letterforms ${build}. Every letter must be complete, correctly spelled and easy to read. Theme: typography art, where the phrase itself is the artwork; the material, pattern, colors, accents and any character all match the meaning of the phrase so the piece feels like one idea. ${MODERN} ${CTA_OUTPUTS.has(c.output)?`Add a small call-to-action line, “${c.cta=pick(['SHOP THE PRINT','FOLLOW FOR MORE','TAG A FRIEND WHO NEEDS THIS'])}”, under the main word in a clean, contrasting style. `:''}${c.info?`Below it, add a clean info panel listing exactly: ${c.info.map((t,i)=>`“${i+1}. ${t}”`).join(', ')}. `:''}${ch&&MALE_RE.test(c.subject)?MASC+' ':''}${ch?`Include ${c.subject}, posing with and interacting with the letters; ${/group|friends/.test(ch.name)?'the characters are':'the character is'} clearly visible and fully rendered, but the lettering stays the hero. `:''}${c.output==='T-Shirt Design'?'Present it as an isolated vignette on a clean background.':`Set it on ${art(c.scene)}.`} Overall vibe: ${vName.toLowerCase()}, ${dir}. Render it in ${art(c.style.toLowerCase()).replace(/\b3d\b/g,'3D')} style with ${art(c.mood.toLowerCase())} mood, with hyper-detailed material texture, glossy highlights and real cast shadows on every letter. Lighting: ${pick(POP.light)(...c.palette.filter(x=>!/^(White|Black|Ivory|Cream)$/.test(x)).concat(c.palette).slice(0,2).map(x=>x.toLowerCase()))}. Color: ${colorLine(c.palette)} Add ${join(c.elements).toLowerCase()} as supporting accents. Use ${art(c.composition.toLowerCase())} composition. ${formatFor(c)?formatFor(c)+' ':''}No brand logos. Quality: high-end, magazine-cover and luxury ad campaign quality, 8K detail, razor-sharp focus and crisp, legible lettering.`;
   c.fields=[['Challenge Type',c.type],['Vibe',c.vibe],[c.info?'Headline + Info':'Phrase','“'+c.phrase+'”'+(c.info?' · '+c.info.map((t,i)=>(i+1)+'. '+t).join(' · '):''),true],
     ['Material',collage?'Mixed materials, one per letter':c.material],['Texture',collage?'Varies by letter':c.texture],['Pattern',collage?'Varies by letter':c.pattern],['Size / Scale',c.size],['Layout',c.layout],['Letterforms',c.typography],
     ['Setting / Scene',c.scene],['Visual Style',c.style],['Mood / Energy',c.mood],['Color Palette',c.palette.join(' + ')],['Decorative Elements',c.elements.join(' · ')],['Composition',c.composition],['Lighting',c.light],...(c.camera?[['Camera',c.camera]]:[]),['Output Type',c.output]];
@@ -1014,9 +1149,11 @@ function generate(theme='Anything',vibeName='Any',opts={}){
     let pool=allowed.length>1?allowed.filter(x=>!recentT.includes(x.type)):allowed;
     if(!pool.length)pool=allowed.filter(x=>x.type!==lastType);
     if(!pool.length)pool=allowed;
-    const jk=pool.find(x=>x.type==='JOKES & HUMOR');
-    const p=(jk&&Math.random()<.07)?jk:pick(pool);
+    const jk=pool.find(x=>x.type==='JOKES & HUMOR'),cz=pool.find(x=>x.type==='CRAZY & UNEXPECTED');
+    const rr=Math.random();
+    const p=(jk&&rr<.06)?jk:(cz&&rr>=.06&&rr<.13)?cz:pick(pool);
     const FO=opts.force||null;
+    CUR_TYPE=p.type;
     let vName=(FO&&FO.vibe)?FO.vibe:(kH&&F)?F.vibe:vibeFor(p.type);
     if(FO&&!FO.vibe){for(let k=0;k<12&&vName==='Informative';k++)vName=vibeFor(p.type);if(vName==='Informative')vName='Playful';}
     const V=VIBES[vName];
@@ -1040,6 +1177,7 @@ function generate(theme='Anything',vibeName='Any',opts={}){
     const c={type:p.type,subject:(kS&&F)?F.subject:s.alive?bringToLife(s.name):describe(s)+(prop?`, posed with ${plural.has(prop)||/^(pastel eggs|watermelon slices|fireworks|food drive boxes)/.test(prop)?prop:art(prop)} as the featured item`:''),scene:(kS&&F)?F._scene0:pick(s.scenes),style:pick(styles),mood:pick(V.moods),vibe:vName,info:null,
       palette:(kC&&F)?F.palette.slice():pick(split(PALS[p.type])).split(','),typography:(kL&&F)?F.typography:(FONTS.type[p.type]&&Math.random()<.6)?pick(FONTS.type[p.type]):pick(FONTS.vibe[vName]),phrase:freshPick(p.phrases,HIST.phrases),
       elements:sample(p.elements,2+Math.floor(Math.random()*2)),composition:pick(p.compositions),output:FO?FO.output:pick(p.outputs),twist:null};
+    if(!kC){const gp=greekPalette(p.type,s.name);if(gp)c.palette=gp;}
     c._scene0=c.scene;c._s0=s0;c._s=s;c._prop=prop;
     const COMPKEY=['Album Cover','Menu','Postcard','Invitation','Magazine Cover','Billboard','Infographic'];
     {const k=COMPKEY.find(w=>c.composition.includes(w));if(k&&!c.output.includes(k.replace(' Layout',''))){const alt=p.compositions.filter(x=>!COMPKEY.some(w=>x.includes(w)));c.composition=alt.length?pick(alt):'Centered Hero';}}
@@ -1055,8 +1193,10 @@ function generate(theme='Anything',vibeName='Any',opts={}){
     if(JOKE[s0.name]){c.phrase=freshPick(split(JOKE[s0.name]),HIST.phrases);c.info=null;c.joke=true;}
     if(kH&&F){c.phrase=F.phrase;c.info=F.info;c.joke=F.joke;if(c.info&&c.output!=='T-Shirt Design')c.composition='Infographic Poster Layout';}
     if(opts.avoidPhrases&&opts.avoidPhrases.includes(c.phrase)){if(c.joke||c.info)continue;const pool=[...p.phrases,...split(FUNNY[p.type]||'')].filter(x=>!opts.avoidPhrases.includes(x));if(!pool.length)continue;c.phrase=pick(pool);}
-    if(Math.random()<.4)c.twist='Wild card: '+wildCard(p,s.person||s.alive);
-    const isGroup=/group|couple|friends|court|sisters|volunteers|choir|team|family|grand|mother|father|siblings|cousins|kids|students|teens|seniors/.test(s.name);
+    if(Math.random()<.4)c.twist='Wild card: '+wildCard(p,s.person||s.alive,vName==='Funny'||vName==='Playful');
+    const isGroup=/group|couple|friends|court|sisters|volunteers|choir|team|family|grand|mother|father|siblings|cousins|kids|students|teens|seniors|brothers|members|alumni|band|squad|ladies|girlfriends|guys’|fellas|majorettes/.test(s.name);
+    const hasMen=MALE_RE.test(c.subject||'');
+    if(hasMen&&!isGroup&&DOLLISH.has(c.style)){const alt=stylesFor(p,s,'realistic');c.style=alt.length?pick(alt):'Cinematic realism';}
     const isolated=/T-Shirt|Patch|Sticker/.test(c.output);
     const [ca,cb]=c.palette.filter(x=>!/^(White|Black|Ivory|Cream)$/.test(x)).concat(c.palette);
     const lc=x=>x.toLowerCase();
@@ -1074,21 +1214,26 @@ function generate(theme='Anything',vibeName='Any',opts={}){
     if(c.joke&&!c.cta&&c.output==='Social Media Graphic'&&Math.random()<.6)c.cta=pick(split(T[2]));
     parts.push(`Theme: ${T[0]}, ${T[1]}. Tell one connected story: the subject, setting, props, colors, lettering and accents all belong to this theme and support the headline, and nothing in the frame is random or unrelated.`);
     if(s.alive)parts.push('The object character is the star of the image: front and center, full of personality, with a clear, readable expression, rendered in crisp detail and never cropped or hidden.');
+    if(c.type==='KIDS & PLAY')parts.push('Keep everything kid-friendly, safe and wholesome: bright, joyful and full of wonder.');
+    if(c.type==='CRAZY & UNEXPECTED')parts.push('Make it gloriously over-the-top and absurd, like a viral moment people can’t stop sharing, while everyone stays classy, flattering and family-friendly.');
     if(c.joke)parts.push(`The joke has to land at a glance: ${isGroup?'their':'the character’s'} exaggerated expressions and body language sell the moment like a viral meme, and the headline is the punchline. ${isGroup?'Every face is':'The face is'} clearly visible and rendered in sharp, flattering detail.`);
     if(s.person&&!c.joke)parts.push(`${isGroup?'Give them':'Give the character'} ${pick(isGroup?POP.poseGroup:POP.poseOne)}; ${isGroup?'every face and outfit is':'face and outfit are'} rendered in sharp, flattering detail, clearly visible and never cropped out or hidden.`);
     parts.push(MODERN);
-    parts.push(`Vibe: ${lc(c.vibe)}, ${s.person||s.alive?V.dir:V.dir.replace('expressive, flattering faces, ','')}. Style: ${lc(c.style).replace(/\b3d\b/g,'3D')} with ${art(lc(c.mood))} mood.`);
+    if(hasMen)parts.push(MASC);
+    parts.push(`Vibe: ${lc(c.vibe)}, ${(hasMen&&!isGroup&&MALE_DIR[c.vibe])?MALE_DIR[c.vibe]:(s.person||s.alive?V.dir:V.dir.replace('expressive, flattering faces, ',''))}. Style: ${lc(c.style).replace(/\b3d\b/g,'3D')} with ${art(lc(c.mood))} mood.`);
     parts.push(`Lighting: ${c.light}.`);
     if(c.camera)parts.push(`Camera: ${c.camera}.`);
     if(!isolated)parts.push(`Depth: ${lc(c.elements[0])} in the soft-focus foreground, the ${isGroup?'characters':(s.person||s.alive)?'character':'subject'} crisp in the middle, and a richly detailed background. Style the whole set in the palette with color-blocked backdrops and props, so nothing in the frame is plain, empty or beige.`);
-    parts.push(`Color: ${join(c.palette).toLowerCase()}, fully saturated and high contrast, with deep shadows and bright highlights. No muted, faded, sepia, beige or washed-out tones.`);
+    parts.push(`Color: ${colorLine(c.palette)}`);
     parts.push(c.info?`Text: the headline “${c.phrase}” as ${c.typography}, plus a bright, easy-to-read info panel listing exactly: ${c.info.map((t,i)=>`“${i+1}. ${t}”`).join(', ')}. Spell all text exactly as written.`
                      :`Text: “${c.phrase}” as ${c.typography}, with real depth, cast shadows and a contrasting edge so it pops off the background. ${c.pair?c.pair+' ':''}Spell it exactly as written.`);
     parts.push(`Accents: ${join(c.elements).toLowerCase()}, layered around the subject without crowding it. Composition: ${lc(c.composition)}, with one clear focal point and clean space for the lettering.`);
     if(c.cta)parts.push(`Call to action: add “${c.cta}” as a smaller, clear call-to-action line in a contrasting button or banner, placed so it reads right after the headline. Spell it exactly as written.`);
     if(c.twist)parts.push(c.twist);
-    if(FORMAT[c.output])parts.push(FORMAT[c.output]);
-    if(c.type==='SISTERHOOD & GREEK LIFE')parts.push('Do not include crests, shields or official organization insignia.');
+    if(formatFor(c))parts.push(formatFor(c));
+    if((c.type==='SISTERHOOD & GREEK LIFE'||c.type==='GREEK LIFE')&&s.person)parts.push(`Everyone in the group wears coordinated outfits in ${join(c.palette).toLowerCase()}, the organization’s colors.`);
+    if(c.type==='SISTERHOOD & GREEK LIFE'||c.type==='GREEK LIFE')parts.push('Do not include crests, shields, Greek letters, hand signs or any real organization names or insignia.');
+    if(c.type==='HBCU CULTURE')parts.push('Do not include any real school names, mascots, logos or crests; keep it a fictional, generic HBCU.');
     parts.push('No brand logos. Quality: high-end, magazine-cover and luxury ad campaign quality, 8K detail, razor-sharp focus, flawless surface, skin and fabric detail, crisp edges and clean, legible typography.');
     c.prompt=parts.join(' ');
     c.personality=pick(personalities);c.number=++sequence;lastType=c.type;lastPhrase=c.phrase;
@@ -1132,6 +1277,13 @@ const CAP={
  'PATCHES & STICKERS':['#ChenillePatch #StickerShop #CustomPatches #StickerArt #SmallBatch','Small design, big personality.|Stick it, patch it, show it off.'],
  'ANTHROPOMORPHIC OBJECTS':['#CharacterDesign #CuteArt #FunnyArt #3DArt #DigitalArt','Everyday objects, big personalities.|Even my coffee cup has more personality than me today.'],
  'TYPOGRAPHY ART':['#Typography #LetteringArt #TypeDesign #WordArt #QuoteArt','Words worth framing.|Say it louder, in style.'],
+ 'GREEK LIFE':['#BlackGreekLife #Probate #StepShow #Brotherhood #Sisterhood','Tradition, service and bonds that last a lifetime.|Once you cross, it’s forever.'],
+ 'HBCU CULTURE':['#HBCU #HBCUPride #Homecoming #HBCUMade #TheYard','Homecoming isn’t a weekend, it’s a holiday.|HBCU made, world ready.'],
+ 'FRIENDS & BFFS':['#BestFriends #GirlsTrip #SquadGoals #FriendshipGoals #Besties','Friends are the family we choose.|Same energy, different day, same best friend.'],
+ 'COUPLES & LOVE':['#BlackLove #CoupleGoals #DateNight #Engaged #LoveLooksGoodOnUs','Love looks good on us.|Still choosing you, every day.'],
+ 'AI & CREATORS':['#AIForCreators #AIBusiness #CreatorEconomy #WorkSmarter #BlackInAI','Work smarter, create bigger.|AI is the tool. You’re the talent.'],
+ 'KIDS & PLAY':['#KidsFun #Playtime #ToyLove #KidsActivities #LittleOnes','Playtime is serious business.|Little hands, big imaginations.'],
+ 'CRAZY & UNEXPECTED':['#Hilarious #SoExtra #FunnyArt #ThisIsSoMe #LOL','Some people are extra. We’re the main event. 😂|No thoughts, just vibes and chaos.'],
  'JOKES & HUMOR':['#Relatable #FunnyQuotes #Memes #LOL #ThisIsSoMe','If you know, you know. 😂|Tell me you’ve been here without telling me.']
 };
 const VIBE_EMOJI={Funny:'😂',Playful:'✨',Urban:'🔥',Edgy:'⚡',Professional:'💼',Classy:'🥂',Glam:'💎',Informative:'📌'};
@@ -1144,13 +1296,19 @@ function caption(c,D){
   const det=[];
   if(D.name)det.push(`✨ ${D.name}`);
   const when=[D.date&&`📅 ${D.date}`,D.time&&`⏰ ${D.time}`,D.location&&`📍 ${D.location}`].filter(Boolean);
-  if(when.length)det.push(when.join('  '));
+  if(when.length&&isEventOut(c))det.push(when.join('  '));
   if(D.contact)det.push(`🔗 ${D.contact}`);
   if(det.length)lines.push('',...det);
   lines.push('',c.cta?`👉 ${c.cta}`:(/Funny|Playful/.test(c.vibe)?'Tag someone who needs to see this 👇':'Save this and share it with someone who needs it 💗'));
   return lines.join('\n');
 }
 function hashtags(c){return (CAP[c.type]||['#SurpriseMeSTG'])[0];}
+const EVENT_TYPES=new Set(['PARTY / CELEBRATION','FAMILY REUNION','SCHOOL SPIRIT / GRADUATION','MUSIC / ENTERTAINMENT','CHRISTMAS / WINTER','FALL / THANKSGIVING','HALLOWEEN','SPRING / EASTER','SUMMER / 4TH OF JULY','VALENTINE’S DAY','FAITH & CHURCH','COMMUNITY EVENTS','SISTERHOOD & GREEK LIFE','GREEK LIFE','HBCU CULTURE','KIDS & PLAY','RETRO CULTURE','SPORTS HYPE','AI & CREATORS','WELLNESS / SELF-CARE','FRIENDS & BFFS']);
+function isEventOut(c){return /Invitation|Concert Poster|Program Cover/.test(c.output)||(/Flyer|Yard Sign/.test(c.output)&&EVENT_TYPES.has(c.type));}
+function formatFor(c){
+  if(c.output==='Flyer'&&!isEventOut(c))return 'Format: an 8.5x11 promotional flyer with the phrase as the headline and a clean, eye-catching layout.';
+  return FORMAT[c.output]||'';
+}
 function applyDetails(c,D){
   D=cleanD(D);let p=c.prompt;
   if(!D.name&&!D.date&&!D.time&&!D.location&&!D.contact)return p;
@@ -1160,7 +1318,7 @@ function applyDetails(c,D){
     if(p.includes('“YOUR NAME”'))p=p.split('“YOUR NAME”').join(`“${D.name}”`);
     else adds.push(`Feature the name “${D.name}” as a clear secondary line of text near the headline, spelled exactly as written.`);
   }
-  if(!merch&&when){
+  if(isEventOut(c)&&when){
     if(p.includes('“DATE · TIME · LOCATION”'))p=p.split('“DATE · TIME · LOCATION”').join(`“${when}”`).replace(`“${when}” for easy editing`,`“${when}”`);
     else adds.push(`Add a clean details line that reads exactly: “${when}”.`);
   }
@@ -1202,6 +1360,7 @@ function collectionPrompt(from,items){
     const text=c.info?`headline “${c.phrase}” with an info panel listing exactly: ${c.info.map((t,j)=>`“${j+1}. ${t}”`).join(', ')}`:`headline “${c.phrase}”`;
     lines.push(`Image ${i+2}: ${where}. Colors: ${join(c.palette).toLowerCase()}. Text: ${text}, as ${c.typography}${c.cta?`, plus the call to action “${c.cta}”`:''}. Spell all text exactly as written.`);
   });
+  if(!from.prompt.includes(MASC)&&items.some(c=>MALE_RE.test(c.subject||'')))lines.push(MASC);
   return from.prompt.replace('No brand logos.',lines.join(' ')+' No brand logos.');
 }
 return {generate,collection,collectionPrompt,colors,caption,hashtags,applyDetails,themes:Object.keys(themes),vibes:['Any',...Object.keys(VIBES)],
